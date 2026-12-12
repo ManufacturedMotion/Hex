@@ -4,8 +4,6 @@ These boards are independent designs. Each can be used in a separate project wit
 
 ## Weevil · Three-motor BLDC controller
 
-[Open Weevil in KiCad](Weevil/Weevil.kicad_pro)
-
 - **Motor drive.** An STM32G474QET6 controls three three-phase BLDC stages designed for field-oriented control (FOC). Each stage uses a DRV8323S gate driver and six external CSD19532Q5B MOSFETs. The MCU configures the drivers over SPI and reads their shared fault signal.
 - **Current and voltage sensing.** Three low-side shunts per motor feed the gate driver's integrated current-sense amplifiers, giving the MCU nine analog current signals. A separate voltage divider and filter let the MCU measure the DC bus voltage.
 - **Temperature monitoring.** Each motor channel has a two-pin input for an external NTC thermistor. A fourth NTC input can monitor another point, such as the controller heatsink or enclosure. Firmware reads these channels through the MCU's ADCs.
@@ -16,15 +14,10 @@ These boards are independent designs. Each can be used in a separate project wit
 
 ## Roly-poly · Magnetic angle encoder
 
-[Open Roly-poly in KiCad](Roly-poly/Roly-poly.kicad_pro) · [Pinout and mounting details](Roly-poly/README.md)
-
 - **Position sensing.** An MT6701 reads the absolute angle of a rotating magnet for applications such as joint or shaft position feedback.
-- **Host interface.** A side-entry six-pin JST GH connector carries 3.3 V power, ground, and the SSI signals. A compatible host supplies the clock and chip select, and Roly-poly returns angle data on its serial output. Pin 4 is unconnected.
-- **Mechanical mounting.** The 26.6 × 26.5 mm board has three M3 clearance holes on an 18 mm equilateral pattern centered on the sensor, providing a reference for aligning the magnet.
+- **Host interface.** A side-entry six-pin JST GH connector carries 3.3 V power and the SSI interface. A compatible host supplies the clock and chip select, and Roly-poly returns angle data on its serial output.
 
 ## Mantis · Main controller board
-
-[Open Mantis in KiCad](Mantis/Mantis.kicad_pro)
 
 Mantis is the planned main control board. Its KiCad project contains a blank schematic and PCB.
 

@@ -21,10 +21,8 @@ References: [NOVOSENSE MT6701 datasheet](https://www.novosns.com/enfiles/MT6701_
 
 ## PCB layout
 
-The board has a 26.6 x 26.5 mm rounded five-sided outline with its lower corners tapered inward to a 10.7 mm connector-side base. U1 geometric center is at KiCad board coordinate (163.5, 113.6) mm, exactly at the centroid of three 3.2 mm non-plated M3 clearance holes at (163.5, 103.2077), (154.5, 118.7962), and (172.5, 118.7962) mm. These holes form an 18 mm equilateral pattern. The JST GH side-entry connector is along the lower edge; the connector-side board edge is at y=125.5 mm, leaving 1.0 mm between the edge and the outer edge of its mounting pads. The outline retains clearance around the mounting holes and routed connector. The repository Hexapod logo is on B.SilkS, enlarged and centered, and as a smaller filled white silhouette on F.SilkS, to the left of the top mounting hole. The front silkscreen also reads `HEX4 ENCODER V1.0` and `Nov. 2026`.
+The PCB outline is a 14.00 × 7.00 mm rectangle with no mounting holes. Its opposite corners are (156.50, 118.50) mm and (170.50, 125.50) mm in KiCad coordinates. The midpoint is (163.50, 122.00) mm, identical to the nominal center of U1's SOP-8 package. The center is 7.00 mm from either side edge and 3.50 mm from either end. The [MT6701 datasheet](https://www.novosns.com/enfiles/MT6701_Rev.1.8.pdf#page=3) locates the sensing center at the package center.
 
-Both SCK vias are 0.8 mm diameter with 0.4 mm drills. They are routed clear of SMT pads; a geometry check found no via/SMD pad overlap. Pin 4 (ENC_MOSI) remains unconnected because the MT6701 SSI read interface has no MOSI input.
+Ground pours on both copper layers are joined by eleven vias. Each back-layer region has at least two connections to the continuous front pour. Removing the routed ground tracks and then removing any single ground via in a test copy leaves all ground pads connected after a zone refill.
 
-The [supplied v1.0 fabrication files and DRC report](releases/v1.0/) are archived with their original filenames.
-
-The MT6701 sensing center is at the geometric center of its SOP-8 package (KiCad board coordinate x=163.5 mm, y=113.6 mm), coincident with the centroid of the mounting-hole centers. Align the magnet to this point; the datasheet recommends a 0.5–2.0 mm sensor-to-magnet gap and limits offset to 0.3 mm. Before fabrication, confirm the three-hole pattern and connector clearance against the joint CAD/mechanical design. The mounting hole locations are an initial proposal because the motor/joint bolt pattern was not provided.
+The [archived v1.0 fabrication files and DRC report](releases/v1.0/) describe the earlier outline with mounting holes.
