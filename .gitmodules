@@ -10,3 +10,6 @@
 	path = Hex3
 	url = https://github.com/ManufacturedMotion/Hex3.git
 	branch = main	
+[submodule "Hex4"]
+	path = Hex4
+	url = git@github.com:ManufacturedMotion/Hex4.git

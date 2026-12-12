@@ -1,0 +1,5 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+C1,0603,1,100nF,
+D1,D_SOD-323,1,TVS 6V,
+J1,JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal,1,JST_GH_SM06B-GHS-TB,
+U1,SOIC-8_3.9x4.9mm_P1.27mm,1,MT6701CT-STD,

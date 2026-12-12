@@ -1,0 +1,9976 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7642b0b4-a06f-5567-a02e-4e3477981b88")
+	(paper "A2")
+	(title_block
+		(title "Motor 3 / three-phase bridge and low-side sensing")
+		(date "2026-09-06")
+		(rev "F - DRAFT")
+		(company "Flux | Three-motor FOC driver")
+		(comment 1 "Not released for PCB fabrication; see DESIGN_NOTES.md")
+		(comment 2 "36 V nominal / 42 V full-charge assumption; 15-30 A phase peak scenarios")
+	)
+	(lib_symbols
+		(symbol "FluxLowSide:C"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 5.842 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "C"
+				(at 0 3.302 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 4.318)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 4.318)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "FluxLowSide:CSD19532Q5B"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CSD19532Q5B"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd19532q5b.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CSD19532Q5B_0_1"
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.81) (xy 2.54 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.635) (xy 0 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 1.27 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 1.27 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy 2.54 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 3.81) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 0 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -3.81) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "CSD19532Q5B_1_1"
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(name "S"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(hide yes)
+					(name "S"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(hide yes)
+					(name "S"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 5.08)
+					(name "G"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(name "D"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(hide yes)
+					(name "D"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(hide yes)
+					(name "D"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(hide yes)
+					(name "D"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "FluxLowSide:Conn02"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn02"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn02_0_1"
+				(rectangle
+					(start -3.81 6.35)
+					(end 3.81 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Conn02_1_1"
+				(pin passive line
+					(at -8.89 2.54 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -2.54 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "FluxLowSide:Conn03"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn03"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn03_0_1"
+				(rectangle
+					(start -3.81 8.89)
+					(end 3.81 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Conn03_1_1"
+				(pin passive line
+					(at -8.89 5.08 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 0 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -5.08 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "FluxLowSide:DRV8323SRTAR"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 59.69 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DRV8323SRTAR"
+				(at 0 57.15 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv8323.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DRV8323SRTAR_0_1"
+				(rectangle
+					(start -22.86 54.61)
+					(end 22.86 -54.61)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "DRV8323SRTAR_1_1"
+				(pin passive line
+					(at -27.94 35.56 0)
+					(length 5.08)
+					(name "CPL"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -27.94 40.64 0)
+					(length 5.08)
+					(name "CPH"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at -27.94 30.48 0)
+					(length 5.08)
+					(name "VCP"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -27.94 50.8 0)
+					(length 5.08)
+					(name "VM"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 45.72 0)
+					(length 5.08)
+					(name "VDRAIN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 50.8 180)
+					(length 5.08)
+					(name "GHA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 45.72 180)
+					(length 5.08)
+					(name "SHA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 40.64 180)
+					(length 5.08)
+					(name "GLA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 27.94 35.56 180)
+					(length 5.08)
+					(name "SPA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 27.94 30.48 180)
+					(length 5.08)
+					(name "SNA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 27.94 5.08 180)
+					(length 5.08)
+					(name "SNB"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 27.94 10.16 180)
+					(length 5.08)
+					(name "SPB"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 15.24 180)
+					(length 5.08)
+					(name "GLB"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 20.32 180)
+					(length 5.08)
+					(name "SHB"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 25.4 180)
+					(length 5.08)
+					(name "GHB"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 0 180)
+					(length 5.08)
+					(name "GHC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 -5.08 180)
+					(length 5.08)
+					(name "SHC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 -10.16 180)
+					(length 5.08)
+					(name "GLC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 27.94 -15.24 180)
+					(length 5.08)
+					(name "SPC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 27.94 -20.32 180)
+					(length 5.08)
+					(name "SNC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 -35.56 180)
+					(length 5.08)
+					(name "SOC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 -30.48 180)
+					(length 5.08)
+					(name "SOB"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 -25.4 180)
+					(length 5.08)
+					(name "SOA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -27.94 20.32 0)
+					(length 5.08)
+					(name "VREF"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at -27.94 -45.72 0)
+					(length 5.08)
+					(name "nFAULT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at -27.94 -40.64 0)
+					(length 5.08)
+					(name "SDO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 -35.56 0)
+					(length 5.08)
+					(name "SDI"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 -30.48 0)
+					(length 5.08)
+					(name "SCLK"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 -25.4 0)
+					(length 5.08)
+					(name "nSCS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 -15.24 0)
+					(length 5.08)
+					(name "ENABLE"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 -20.32 0)
+					(length 5.08)
+					(name "CAL"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -27.94 -50.8 0)
+					(length 5.08)
+					(name "AGND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at -27.94 25.4 0)
+					(length 5.08)
+					(name "DVDD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 15.24 0)
+					(length 5.08)
+					(name "INHA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 0 0)
+					(length 5.08)
+					(name "INLA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 10.16 0)
+					(length 5.08)
+					(name "INHB"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 -5.08 0)
+					(length 5.08)
+					(name "INLB"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 5.08 0)
+					(length 5.08)
+					(name "INHC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 -10.16 0)
+					(length 5.08)
+					(name "INLC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 27.94 -40.64 180)
+					(length 5.08)
+					(name "PGND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 27.94 -45.72 180)
+					(length 5.08)
+					(name "EP"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "FluxLowSide:R"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Open = high; short = low."
+		(exclude_from_sim no)
+		(at 518.16 326.39 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "1f34e3ae-bad1-50ab-8fc9-ffae22ca1753")
+	)
+	(text "EP is symbol pin 41; match this in the assigned RTA footprint."
+		(exclude_from_sim no)
+		(at 20.32 196.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2f636ecb-db15-5e18-b9a5-10426f56e578")
+	)
+	(text "THREE-MOTOR BLDC FOC DRIVER"
+		(exclude_from_sim no)
+		(at 20.32 16.51 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "371bc2db-083c-5e47-bc87-708ff27e9b62")
+	)
+	(text "Motor 3 / three-phase bridge and low-side sensing"
+		(exclude_from_sim no)
+		(at 20.32 24.13 0)
+		(effects
+			(font
+				(size 3.175 3.175)
+			)
+			(justify left)
+		)
+		(uuid "39407424-ef62-5e35-aada-6a833c389631")
+	)
+	(text "CPH-CPL flying cap and VCP-VM cap are DIFFERENT networks."
+		(exclude_from_sim no)
+		(at 20.32 369.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6a9d3009-f020-5ff0-a763-1c42e46541d5")
+	)
+	(text "100 V MOSFET CANDIDATE / NOT THERMALLY QUALIFIED"
+		(exclude_from_sim no)
+		(at 218.44 46.99 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+			(justify left)
+		)
+		(uuid "7080b1cf-1eb7-50d6-bca0-9df05f446aaf")
+	)
+	(text "ADC FILTERS / STARTING VALUES: 100R + 1nF (tau = 0.1 us)"
+		(exclude_from_sim no)
+		(at 217.17 321.31 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+			(justify left)
+		)
+		(uuid "782b64cc-4f4e-562b-b9c6-e549bd93e1ac")
+	)
+	(text "Pins: G=4; S=1,2,3; D=5,6,7,8 (includes drain heat pad)."
+		(exclude_from_sim no)
+		(at 217.17 307.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "850b7b6b-e484-5b6b-abfb-307b26409386")
+	)
+	(text "SPx: Kelvin to shunt TOP. SNx: Kelvin to shunt GND pad."
+		(exclude_from_sim no)
+		(at 20.32 204.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8f6710a3-a974-5b5f-ace0-c5229f3e446d")
+	)
+	(text "3x PWM mode: INLx = PHASE_ENABLE; INHx = phase PWM. Gate driver handles complementary outputs."
+		(exclude_from_sim no)
+		(at 217.17 397.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a0d66089-d7f1-583d-99de-f98437100e90")
+	)
+	(text "R/T curve and limits TBD."
+		(exclude_from_sim no)
+		(at 518.16 320.04 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "a14f9da0-3fc8-57b2-8dde-a8ebc2172350")
+	)
+	(text "CSA_GAIN=20 V/V, VREF_DIV=1, CSA_FET=0, LS_REF=0. Calibrate offsets at known zero current."
+		(exclude_from_sim no)
+		(at 217.17 403.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a2fab60e-d703-5352-9a52-2064543bee50")
+	)
+	(text "AGND, PGND and exposed pad connect to the GND plane."
+		(exclude_from_sim no)
+		(at 20.32 210.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c27823d9-4a74-53a9-b3fe-edc9f92b5f10")
+	)
+	(text "REV F - ENGINEERING DRAFT | STM32G474 + DRV8323S / LOW-SIDE SHUNTS"
+		(exclude_from_sim no)
+		(at 20.32 30.48 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left)
+		)
+		(uuid "d9205b74-8112-5f9b-9d2f-b248866961b2")
+	)
+	(text "MOTOR NTC / 10k ASSUMED"
+		(exclude_from_sim no)
+		(at 518.16 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e6552b08-faea-599c-bbb1-ac3747689bb5")
+	)
+	(text "GATE DRIVER / SPI + INTEGRATED CSAs"
+		(exclude_from_sim no)
+		(at 20.32 46.99 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+			(justify left)
+		)
+		(uuid "f5e9e278-265d-51bb-999e-d90b6294ca44")
+	)
+	(text "DVDD is local only; never parallel the three DVDD outputs."
+		(exclude_from_sim no)
+		(at 20.32 377.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ffe6cd1a-84dd-5bc3-8185-7a5b613e3a79")
+	)
+	(wire
+		(pts
+			(xy 547.37 300.99) (xy 547.37 311.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00122c53-623a-5f26-8461-9a2c23472cfe")
+	)
+	(wire
+		(pts
+			(xy 434.34 87.63) (xy 424.18 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00b1f922-8be8-5772-8356-abd6c0e41c70")
+	)
+	(wire
+		(pts
+			(xy 171.45 247.65) (xy 171.45 257.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "016ad348-135b-591c-884d-528d2b3aaa33")
+	)
+	(wire
+		(pts
+			(xy 361.95 345.44) (xy 351.79 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01a96482-5d7f-595d-9f30-bb0fc84cb097")
+	)
+	(wire
+		(pts
+			(xy 544.83 91.44) (xy 534.67 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05212911-6e13-50af-9278-ceb01a8dbd18")
+	)
+	(wire
+		(pts
+			(xy 347.98 87.63) (xy 364.49 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05728ed2-ffda-5d7b-a4e6-0e0a6690a749")
+	)
+	(wire
+		(pts
+			(xy 171.45 349.25) (xy 171.45 359.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05b0326b-2a2f-5d0e-a135-830883193e66")
+	)
+	(wire
+		(pts
+			(xy 35.56 349.25) (xy 35.56 359.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "066ded94-868d-5af3-ae73-6aa17dbe9225")
+	)
+	(wire
+		(pts
+			(xy 54.61 82.55) (xy 44.45 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09b7b14d-dcd7-5b69-91da-c96f22b5f4a6")
+	)
+	(wire
+		(pts
+			(xy 35.56 339.09) (xy 35.56 328.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c487d5d-62fd-5d31-b4cc-5daa9feeabe4")
+	)
+	(wire
+		(pts
+			(xy 275.59 288.29) (xy 468.63 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f4f4568-278c-5749-b4d1-70cf3dbc17be")
+	)
+	(wire
+		(pts
+			(xy 185.42 195.58) (xy 185.42 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "114afede-3fda-54cd-8f38-d4402c7f0c64")
+	)
+	(wire
+		(pts
+			(xy 444.5 199.39) (xy 461.01 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1212eee6-2d67-5e4d-8538-4e9e22dd7770")
+	)
+	(wire
+		(pts
+			(xy 337.82 199.39) (xy 327.66 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1391a090-667b-5e3c-b8db-8109518a2cbb")
+	)
+	(wire
+		(pts
+			(xy 185.42 101.6) (xy 185.42 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1515c883-33b7-5198-a5fb-e28f1708e609")
+	)
+	(wire
+		(pts
+			(xy 110.49 102.87) (xy 120.65 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16616ac6-f1a9-5f2e-a322-99123647b785")
+	)
+	(wire
+		(pts
+			(xy 106.68 287.02) (xy 106.68 276.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17a04c67-8e1d-5523-b834-742a4c9f195f")
+	)
+	(wire
+		(pts
+			(xy 372.11 345.44) (xy 382.27 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17d0f428-dd81-5427-a41f-456506d20a5e")
+	)
+	(wire
+		(pts
+			(xy 510.54 363.22) (xy 510.54 353.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19d9da1e-b81d-5fef-af94-42548a3178de")
+	)
+	(wire
+		(pts
+			(xy 468.63 266.7) (xy 468.63 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ae8ca62-feb9-5df1-a343-522a7424270a")
+	)
+	(wire
+		(pts
+			(xy 110.49 168.91) (xy 120.65 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c5495ec-bf16-5bec-b16d-fc9707f378c6")
+	)
+	(wire
+		(pts
+			(xy 275.59 64.77) (xy 468.63 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e3a4c44-c877-5c04-8b1a-087809244618")
+	)
+	(wire
+		(pts
+			(xy 468.63 207.01) (xy 468.63 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20f3eb0f-f715-51c3-ad64-3ddcfbaa15cf")
+	)
+	(wire
+		(pts
+			(xy 342.9 232.41) (xy 342.9 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26a3f2ea-c0b8-54cc-95f5-4aba5f9bfef6")
+	)
+	(wire
+		(pts
+			(xy 171.45 339.09) (xy 171.45 328.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27de9144-dd93-5d56-9c57-4e79aa277915")
+	)
+	(wire
+		(pts
+			(xy 372.11 207.01) (xy 372.11 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2858c0a1-fbe8-5f53-938e-e7aebb6c60ea")
+	)
+	(wire
+		(pts
+			(xy 54.61 163.83) (xy 44.45 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29cb7ccf-011d-5efc-8afe-ff02b50da12d")
+	)
+	(wire
+		(pts
+			(xy 54.61 107.95) (xy 44.45 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "301480f3-184b-5e78-beb1-7b986be886fc")
+	)
+	(wire
+		(pts
+			(xy 241.3 199.39) (xy 231.14 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "302698b3-45cb-55b5-8a01-c34731fd6aee")
+	)
+	(wire
+		(pts
+			(xy 246.38 134.62) (xy 246.38 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30ee5101-fbfc-5b56-a854-a77d842cffd8")
+	)
+	(wire
+		(pts
+			(xy 185.42 185.42) (xy 185.42 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31760f79-0dcd-53a5-8c62-714c7d7d374a")
+	)
+	(wire
+		(pts
+			(xy 110.49 97.79) (xy 120.65 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33db624f-b7f1-5d3a-bb38-fe1b33905c51")
+	)
+	(wire
+		(pts
+			(xy 110.49 158.75) (xy 120.65 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "359e3b4e-1dd3-5162-9452-999e8268b6c9")
+	)
+	(wire
+		(pts
+			(xy 275.59 95.25) (xy 275.59 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "372f1b68-ba44-5e9c-8298-73e0ed8116c5")
+	)
+	(wire
+		(pts
+			(xy 246.38 232.41) (xy 246.38 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b76f23b-f4c4-5b5e-af84-43f2b38a5461")
+	)
+	(wire
+		(pts
+			(xy 275.59 207.01) (xy 275.59 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "411c27cb-65ef-5a7f-8241-8b444d8d54fa")
+	)
+	(wire
+		(pts
+			(xy 342.9 124.46) (xy 342.9 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43e4eaaa-6a1b-5de9-91c7-6fffd9b01048")
+	)
+	(wire
+		(pts
+			(xy 110.49 173.99) (xy 120.65 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46138863-c625-5373-b3b1-85c1cc252093")
+	)
+	(wire
+		(pts
+			(xy 552.45 251.46) (xy 562.61 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47aa6cc9-096a-59b9-94f9-98ad020e473a")
+	)
+	(wire
+		(pts
+			(xy 439.42 134.62) (xy 439.42 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4826ee95-16c3-5e72-af2e-2a5fcd9e03f5")
+	)
+	(wire
+		(pts
+			(xy 542.29 251.46) (xy 532.13 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c97109a-484a-5832-b297-db557e53248b")
+	)
+	(wire
+		(pts
+			(xy 106.68 297.18) (xy 106.68 307.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ca0d09b-2e59-5260-b8c7-7a39ca3afeab")
+	)
+	(wire
+		(pts
+			(xy 54.61 77.47) (xy 44.45 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50223200-225b-588c-b696-95cbce4861e4")
+	)
+	(wire
+		(pts
+			(xy 544.83 101.6) (xy 534.67 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54a29790-394e-52a8-b4f8-206fa3062a84")
+	)
+	(wire
+		(pts
+			(xy 54.61 158.75) (xy 44.45 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55bdb13b-a728-5b78-ac8e-06d26412ff39")
+	)
+	(wire
+		(pts
+			(xy 510.54 373.38) (xy 510.54 383.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55f31dad-1231-5a70-89e7-df137bfd6415")
+	)
+	(wire
+		(pts
+			(xy 54.61 97.79) (xy 44.45 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57351bfc-e981-5065-943b-2e3c57b1117c")
+	)
+	(wire
+		(pts
+			(xy 439.42 242.57) (xy 439.42 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5778eb9a-b89e-5107-acee-ad72ffdfeab4")
+	)
+	(wire
+		(pts
+			(xy 35.56 238.76) (xy 35.56 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57d3b8ef-677d-55aa-b8f4-21fc07e94063")
+	)
+	(wire
+		(pts
+			(xy 434.34 199.39) (xy 424.18 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58f95bd9-54c4-592f-9d05-09b4ba313183")
+	)
+	(wire
+		(pts
+			(xy 372.11 74.93) (xy 372.11 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b4828cc-12de-4912-872a-d65eb26f6964")
+	)
+	(wire
+		(pts
+			(xy 110.49 153.67) (xy 120.65 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5be4132e-f2f5-5e08-9bfa-b4b9dae22eb3")
+	)
+	(wire
+		(pts
+			(xy 110.49 118.11) (xy 120.65 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f77453a-84cc-5c71-b7ea-f2fb069adf0e")
+	)
+	(wire
+		(pts
+			(xy 251.46 87.63) (xy 267.97 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6013c928-406e-525d-a11d-5ffa27df1fb5")
+	)
+	(wire
+		(pts
+			(xy 246.38 242.57) (xy 246.38 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "602ac3a3-21ed-5cae-b204-ab46bdbd96e9")
+	)
+	(wire
+		(pts
+			(xy 473.71 345.44) (xy 463.55 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60612ee4-3772-54e4-bff2-205f87e96b10")
+	)
+	(wire
+		(pts
+			(xy 106.68 238.76) (xy 106.68 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60b8431b-59f6-5488-ae1c-77b5ec3ed9bb")
+	)
+	(wire
+		(pts
+			(xy 110.49 82.55) (xy 120.65 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "623a9368-c1ef-5eca-8baf-2ab67985f170")
+	)
+	(wire
+		(pts
+			(xy 171.45 237.49) (xy 171.45 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6297ddbd-b172-5616-b252-efc84398d9dc")
+	)
+	(wire
+		(pts
+			(xy 547.37 167.64) (xy 547.37 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "647d6d6b-0a2b-5257-bec6-a642d51366f7")
+	)
+	(wire
+		(pts
+			(xy 287.02 363.22) (xy 287.02 353.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65e1f988-ce34-5973-8782-892d9c655345")
+	)
+	(wire
+		(pts
+			(xy 544.83 96.52) (xy 534.67 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "665dca54-f8e8-52e7-98c8-b05305c54a84")
+	)
+	(wire
+		(pts
+			(xy 261.62 345.44) (xy 271.78 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67554b67-f51d-5d12-833e-a5e6f8182d35")
+	)
+	(wire
+		(pts
+			(xy 251.46 199.39) (xy 267.97 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67fe46a1-a547-505d-b664-b14c49573e45")
+	)
+	(wire
+		(pts
+			(xy 54.61 102.87) (xy 44.45 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69e64133-4c98-5c40-bf9a-74d8f064e50d")
+	)
+	(wire
+		(pts
+			(xy 110.49 123.19) (xy 120.65 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fc542d9-3e2a-50d6-ba7a-1ae3710f9d5c")
+	)
+	(wire
+		(pts
+			(xy 110.49 77.47) (xy 120.65 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70e9c5db-6eb6-51f0-b433-04379f3c24c6")
+	)
+	(wire
+		(pts
+			(xy 110.49 138.43) (xy 120.65 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71d751b3-14a8-52db-bfb8-78c513a3c5b9")
+	)
+	(wire
+		(pts
+			(xy 337.82 87.63) (xy 327.66 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72c4b0c8-7489-5e3b-959a-ea2d03782a42")
+	)
+	(wire
+		(pts
+			(xy 54.61 179.07) (xy 44.45 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77198768-a8d0-5432-9948-a47ed2ea7b75")
+	)
+	(wire
+		(pts
+			(xy 544.83 209.55) (xy 534.67 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ad0db3b-e72c-5fa0-8674-f82628882d53")
+	)
+	(wire
+		(pts
+			(xy 110.49 113.03) (xy 120.65 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "830872b7-f23a-5f42-b436-5fff11d812bd")
+	)
+	(wire
+		(pts
+			(xy 110.49 143.51) (xy 120.65 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "830cc7ac-4fe3-5558-8f13-e7995a381327")
+	)
+	(wire
+		(pts
+			(xy 35.56 297.18) (xy 35.56 307.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8641849e-6161-5d17-ab67-3d757ad284d5")
+	)
+	(wire
+		(pts
+			(xy 444.5 87.63) (xy 461.01 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "889b18a2-bdb4-547d-87e0-52119cbd11a8")
+	)
+	(wire
+		(pts
+			(xy 468.63 95.25) (xy 468.63 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a78a5cb-7daf-5fe7-b527-c561d7547742")
+	)
+	(wire
+		(pts
+			(xy 110.49 163.83) (xy 120.65 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91e2a0d9-6688-5d7e-929e-c0b7470a6d71")
+	)
+	(wire
+		(pts
+			(xy 110.49 87.63) (xy 120.65 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91f3e819-97a9-5a25-84e9-c50ef94fe289")
+	)
+	(wire
+		(pts
+			(xy 185.42 148.59) (xy 185.42 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9289c9bc-9703-5645-a41c-4ff4684f583f")
+	)
+	(wire
+		(pts
+			(xy 35.56 248.92) (xy 35.56 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9317540f-68e3-5ed5-b1bd-a9c5a16d1fec")
+	)
+	(wire
+		(pts
+			(xy 372.11 266.7) (xy 372.11 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97ed2233-c523-463a-b165-6fd80f447c14")
+	)
+	(wire
+		(pts
+			(xy 106.68 339.09) (xy 106.68 328.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98b3805d-a16e-564f-8cb9-49c7c46e0ab1")
+	)
+	(wire
+		(pts
+			(xy 54.61 113.03) (xy 44.45 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99b6efd1-c5a8-56fb-b587-a8916ca510e9")
+	)
+	(wire
+		(pts
+			(xy 439.42 124.46) (xy 439.42 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b9028dd-a7bd-5ffb-9f3e-2df222a7781c")
+	)
+	(wire
+		(pts
+			(xy 372.11 95.25) (xy 372.11 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fd06af4-7ab6-5124-8fab-30b579c2c9e3")
+	)
+	(wire
+		(pts
+			(xy 483.87 345.44) (xy 494.03 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0073eee-147d-543b-b8a1-84dcb1ed7a97")
+	)
+	(wire
+		(pts
+			(xy 287.02 373.38) (xy 287.02 383.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a40a40a8-353a-5c5c-b632-78918cfc7e1a")
+	)
+	(wire
+		(pts
+			(xy 54.61 87.63) (xy 44.45 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a438cca4-cedb-56c6-b9e5-0c2358707ef3")
+	)
+	(wire
+		(pts
+			(xy 342.9 134.62) (xy 342.9 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6cebd59-4c0c-502f-a31d-34a2312612af")
+	)
+	(wire
+		(pts
+			(xy 110.49 107.95) (xy 120.65 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a75c7174-5854-5860-a383-5ad5e34c299a")
+	)
+	(wire
+		(pts
+			(xy 275.59 64.77) (xy 275.59 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a776571c-b5f7-5aab-843c-7756829ccd56")
+	)
+	(wire
+		(pts
+			(xy 54.61 133.35) (xy 44.45 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8cbcc10-0ec6-58c9-ad71-42798088ef0f")
+	)
+	(wire
+		(pts
+			(xy 439.42 232.41) (xy 439.42 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9b123a3-e5f7-558d-8579-753bb3d18470")
+	)
+	(wire
+		(pts
+			(xy 547.37 157.48) (xy 547.37 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abfc13ed-71ae-51e0-af0b-70d1c73babda")
+	)
+	(wire
+		(pts
+			(xy 347.98 199.39) (xy 364.49 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2dda686-c47d-551c-bdc7-6190bbd4f13d")
+	)
+	(wire
+		(pts
+			(xy 106.68 349.25) (xy 106.68 359.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b62b57f0-78fa-5787-a18d-05e876b1fe8b")
+	)
+	(wire
+		(pts
+			(xy 468.63 64.77) (xy 468.63 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd8646ae-fbd6-527b-b5d8-2174d1b09acd")
+	)
+	(wire
+		(pts
+			(xy 275.59 266.7) (xy 275.59 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdd99d76-7778-5761-8b40-e30f5dbc01b3")
+	)
+	(wire
+		(pts
+			(xy 54.61 128.27) (xy 44.45 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1170239-a7e9-50e7-a4ba-e25f0a347a80")
+	)
+	(wire
+		(pts
+			(xy 35.56 287.02) (xy 35.56 276.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1ac5d87-c0ce-50f4-b86c-4baa492a0a89")
+	)
+	(wire
+		(pts
+			(xy 54.61 118.11) (xy 44.45 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c42e6ee4-2412-5f5f-bd92-b3a2fe6fbcb1")
+	)
+	(wire
+		(pts
+			(xy 110.49 133.35) (xy 120.65 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5716567-ba5f-579e-b5df-a7744badcf44")
+	)
+	(wire
+		(pts
+			(xy 110.49 92.71) (xy 120.65 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5c8dad5-ad8a-5439-b562-c63ae3c77d30")
+	)
+	(wire
+		(pts
+			(xy 54.61 168.91) (xy 44.45 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c83d3975-53f1-55fa-a236-1034d5b10853")
+	)
+	(wire
+		(pts
+			(xy 241.3 87.63) (xy 231.14 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc7ac286-67e3-5409-9658-36597104dfa3")
+	)
+	(wire
+		(pts
+			(xy 106.68 248.92) (xy 106.68 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd7f7b1a-40c8-5888-868a-9ddc33228c39")
+	)
+	(wire
+		(pts
+			(xy 251.46 345.44) (xy 241.3 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1d679aa-4d34-5e3c-a239-c80d9906997d")
+	)
+	(wire
+		(pts
+			(xy 246.38 124.46) (xy 246.38 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d359225a-2899-54cd-bd1d-3640b25f16df")
+	)
+	(wire
+		(pts
+			(xy 54.61 92.71) (xy 44.45 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5e472cf-a711-5610-97d7-f35c13ddfc46")
+	)
+	(wire
+		(pts
+			(xy 342.9 242.57) (xy 342.9 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d88038f9-4ee5-5117-a51a-596b2c1b37a1")
+	)
+	(wire
+		(pts
+			(xy 54.61 123.19) (xy 44.45 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db72f1d1-ffb0-5eb5-96e2-067e86b869bd")
+	)
+	(wire
+		(pts
+			(xy 544.83 204.47) (xy 534.67 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc24366c-5691-5061-8bf8-260757a813ff")
+	)
+	(wire
+		(pts
+			(xy 54.61 148.59) (xy 44.45 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6270271-f3fe-5d5a-90d7-155ed95bf7fe")
+	)
+	(wire
+		(pts
+			(xy 397.51 373.38) (xy 397.51 383.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e79ebf62-a41e-5a74-9d71-d9fd7975b4cb")
+	)
+	(wire
+		(pts
+			(xy 397.51 363.22) (xy 397.51 353.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7b34b4e-f6e9-56ab-b4f8-5020f401b502")
+	)
+	(wire
+		(pts
+			(xy 185.42 138.43) (xy 185.42 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e87ed3ac-b235-5fa2-bad2-eaa0ccc500b0")
+	)
+	(wire
+		(pts
+			(xy 110.49 148.59) (xy 120.65 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e90ad559-4256-5743-82ab-2cf02842056b")
+	)
+	(wire
+		(pts
+			(xy 547.37 290.83) (xy 547.37 280.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebb9767d-ea71-536a-9c15-bf250b85cf95")
+	)
+	(wire
+		(pts
+			(xy 54.61 143.51) (xy 44.45 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec7ddd59-e85a-53e1-8530-de47fbd384d6")
+	)
+	(wire
+		(pts
+			(xy 185.42 91.44) (xy 185.42 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2bc8511-c4e9-5e86-9536-bf687e5c1fcf")
+	)
+	(wire
+		(pts
+			(xy 54.61 173.99) (xy 44.45 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f37c67cd-1a6b-56c1-84d2-04d62a7c782b")
+	)
+	(wire
+		(pts
+			(xy 54.61 153.67) (xy 44.45 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7714ed9-45e2-5ee4-a7f6-a1507079bd13")
+	)
+	(wire
+		(pts
+			(xy 110.49 128.27) (xy 120.65 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f841e39c-39e8-507e-b950-851ee37cf98e")
+	)
+	(wire
+		(pts
+			(xy 54.61 138.43) (xy 44.45 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fab65fa0-1db7-58ce-8533-eab9a3eef5bd")
+	)
+	(global_label "M3_IC"
+		(shape bidirectional)
+		(at 494.03 345.44 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "00e07e5f-dd68-5f16-a6d3-303bc4fd9ef2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 494.03 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_SOA"
+		(shape bidirectional)
+		(at 241.3 345.44 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "013e5531-ee17-5540-b561-82b503e38a9e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 241.3 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_IC"
+		(shape bidirectional)
+		(at 510.54 353.06 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "083c94e3-228b-56ea-8ded-c2d9132e1e31")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 510.54 353.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 534.67 209.55 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "095f1482-0a91-5680-9bf8-13fe42f69707")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 534.67 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_NTC"
+		(shape bidirectional)
+		(at 562.61 251.46 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "0b326be4-1ac2-5b47-9721-ab3ecaf61214")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 562.61 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_PWM_B"
+		(shape bidirectional)
+		(at 44.45 118.11 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "0b9af9ff-bace-5f85-ad5b-ce5883d1171a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GLB"
+		(shape bidirectional)
+		(at 120.65 113.03 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "101b661a-05dc-5a4a-8ce1-6ba33b571d81")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_PWM_A"
+		(shape bidirectional)
+		(at 185.42 81.28 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "119f49d5-57d7-5fe4-961f-2634a325a7cd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 185.42 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GLC_GATE"
+		(shape bidirectional)
+		(at 444.5 199.39 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "1448fa6d-9e54-5844-b2dc-f3fb66027fe9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 444.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape bidirectional)
+		(at 106.68 276.86 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "165fa25c-70df-5e10-b253-1d189fecc9a6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 106.68 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GHA"
+		(shape bidirectional)
+		(at 120.65 77.47 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "1a56a065-0cb7-5756-8be7-004fc4fec345")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_NTC_RAW"
+		(shape bidirectional)
+		(at 534.67 204.47 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "1b62d098-c2ca-5d87-804c-3b7a35eaf07a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 534.67 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape bidirectional)
+		(at 44.45 82.55 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "1c33f6ba-fc25-5d46-995d-ea36620b9614")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 35.56 359.41 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "2150bd46-28e8-5be9-b38d-6d81ebedb0c8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.56 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 547.37 311.15 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "221ca643-9c94-5389-8085-e180704af66f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 547.37 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 185.42 111.76 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "22ccbbd2-adba-5731-a27f-67b6767226bf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 185.42 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_IB"
+		(shape bidirectional)
+		(at 397.51 353.06 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "2531c4f2-6fd2-5329-a72e-09320ffc45ba")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 397.51 353.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_V"
+		(shape bidirectional)
+		(at 534.67 96.52 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "2afaedff-4a9a-5133-a761-565bc8b2b44f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 534.67 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV_CAL"
+		(shape bidirectional)
+		(at 44.45 148.59 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "2d507afc-5f29-58ca-978c-2beabd6d65c8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 171.45 359.41 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "2d773282-e287-55d8-b9d7-cf69ab2cc2ce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.45 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 106.68 359.41 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "2ee03615-fa40-529e-bee3-c4b270ddac40")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 106.68 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV_SCK"
+		(shape bidirectional)
+		(at 44.45 158.75 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "31ffe5d9-290d-5a4f-837d-bab7ce625e5a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_U"
+		(shape input)
+		(at 275.59 165.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "33e4fdc2-e492-492d-b52e-d76a12fdbbed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.5342 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "M3_NTC_RAW"
+		(shape bidirectional)
+		(at 547.37 177.8 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "3644d81e-d1f7-5c69-8f62-92d1336c17da")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 547.37 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_LSB"
+		(shape bidirectional)
+		(at 342.9 252.73 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "3b721970-0924-5d4d-b5f4-c0a257edd765")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_DVDD"
+		(shape bidirectional)
+		(at 35.56 276.86 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "44a21b9e-de94-5069-9790-7b3e4246ad7b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.56 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 120.65 97.79 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "4719d8e0-668f-57c4-b75c-5b06fb296da7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_LSB"
+		(shape bidirectional)
+		(at 372.11 246.38 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "48c0e934-889e-5550-a9df-23f7c1e30871")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 372.11 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_LSA"
+		(shape bidirectional)
+		(at 246.38 252.73 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "4a9fb5b3-d686-5f94-a9f6-34cc3043ada6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 246.38 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_A"
+		(shape bidirectional)
+		(at 547.37 147.32 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "4b97e21c-58b9-5a6b-a433-00f6a00d9a82")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 547.37 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_PHASE_ENABLE"
+		(shape bidirectional)
+		(at 44.45 138.43 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "4cb46547-87bc-5ba4-ae04-a62ee66a2b73")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 106.68 307.34 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "4d710bc6-6c09-576c-8cfc-373b399ceb4c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 106.68 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_W"
+		(shape bidirectional)
+		(at 439.42 144.78 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "4e515e28-6112-5273-8723-a002282ddf8a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 439.42 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_U"
+		(shape bidirectional)
+		(at 246.38 144.78 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "51b8c74a-316b-5546-af9d-f3b934f15b57")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 246.38 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GHA_GATE"
+		(shape bidirectional)
+		(at 251.46 87.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "51f1d23d-3929-525f-8894-6143d318533d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 251.46 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GLB"
+		(shape bidirectional)
+		(at 327.66 199.39 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "559ba195-43b9-5248-96f7-5bfd4fa223ed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 327.66 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_V"
+		(shape bidirectional)
+		(at 372.11 171.45 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "5868bced-e808-5e50-8fff-c9c7a2b9d159")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 372.11 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_PHASE_ENABLE"
+		(shape bidirectional)
+		(at 44.45 128.27 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "586ec6fa-0c52-5796-968d-275674059653")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 120.65 123.19 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "5943d84d-dd51-55ef-bf25-f7a9184e0e7b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 510.54 383.54 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "5db29194-9c55-5eba-a159-6057029d7c4d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 510.54 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_IA"
+		(shape bidirectional)
+		(at 287.02 353.06 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "5eba2533-3e0a-5471-a157-88ba411026a0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 287.02 353.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GLB_GATE"
+		(shape bidirectional)
+		(at 347.98 199.39 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "5ebedd12-9970-511d-96a9-83547307bb3c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_PWM_C"
+		(shape bidirectional)
+		(at 185.42 175.26 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "5fd010f2-4dc2-5724-9a8f-b489e3d65dc9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 185.42 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_LSC"
+		(shape bidirectional)
+		(at 468.63 246.38 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "633011aa-229d-5396-943c-24f90460624f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 468.63 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 171.45 227.33 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "639890da-e218-5b72-a353-43575835eaf9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.45 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 185.42 205.74 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "63f04e4c-1a10-5f68-a288-cf4e2401511d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 185.42 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GHB"
+		(shape bidirectional)
+		(at 120.65 102.87 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "657b5e46-3de4-56f4-9c57-4721e5ca8b23")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_CPH"
+		(shape bidirectional)
+		(at 35.56 228.6 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "6833bcbd-acbe-53e9-9915-a82f23e3e90d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.56 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape bidirectional)
+		(at 275.59 64.77 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "687f79e6-f029-5a06-8ca9-8f0822cc1965")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 275.59 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GLC"
+		(shape bidirectional)
+		(at 120.65 138.43 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "75b20a8a-f153-55ba-877c-a41d02690f0c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape bidirectional)
+		(at 106.68 328.93 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "760a75c9-275f-5dc9-99d6-de7af1358393")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 106.68 328.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GHA"
+		(shape bidirectional)
+		(at 231.14 87.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "7750286c-988b-5bdb-9bcc-01e4aa5c7fbb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_PHASE_ENABLE"
+		(shape bidirectional)
+		(at 44.45 133.35 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "7a7df67b-5702-57bb-b2dd-5018c793b7d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_DVDD"
+		(shape bidirectional)
+		(at 44.45 102.87 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "7dfabf6d-7629-50d8-8e36-d2d8dc341946")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_W"
+		(shape bidirectional)
+		(at 468.63 165.1 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "80ee484a-01d0-506a-acf3-b699d4e837ae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 468.63 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GHB_GATE"
+		(shape bidirectional)
+		(at 342.9 114.3 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "82431a5a-561f-529c-9efb-0058efa987f4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_PWM_B"
+		(shape bidirectional)
+		(at 185.42 128.27 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "84a3b716-80b2-5699-a33a-a1437bef494f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 185.42 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_SOC"
+		(shape bidirectional)
+		(at 463.55 345.44 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "84f00907-b368-56fd-a3ff-42fb354e7467")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 463.55 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape bidirectional)
+		(at 171.45 328.93 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "87b9dc99-f522-506b-becb-14f007e4e7fb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.45 328.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_IA"
+		(shape bidirectional)
+		(at 271.78 345.44 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "8909dd7c-8c25-56eb-884f-f390e3173284")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 271.78 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GHB"
+		(shape bidirectional)
+		(at 327.66 87.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "8a4e6c17-a1e3-58a3-bc03-cb1d918f7c13")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 327.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GLC_GATE"
+		(shape bidirectional)
+		(at 439.42 222.25 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "8c56bf3a-25a3-5422-995f-a33fc20aff2e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 439.42 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 44.45 179.07 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "8dea0d50-e3c5-5956-b93a-3d9da7241248")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GLA_GATE"
+		(shape bidirectional)
+		(at 246.38 222.25 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "8e531cba-f486-50df-b550-13ab1a75d7fc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 246.38 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_LSB"
+		(shape bidirectional)
+		(at 120.65 118.11 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "8f74e855-a4d6-59db-a389-b625efdf5920")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_W"
+		(shape bidirectional)
+		(at 534.67 101.6 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "9046a01c-b547-572c-9d22-bf62ff47aa02")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 534.67 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_CPH"
+		(shape bidirectional)
+		(at 44.45 87.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "93bc7188-4faa-5a9e-9921-d694c12a4592")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GLC"
+		(shape bidirectional)
+		(at 424.18 199.39 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "98a3d467-0dc1-54cd-99ed-d22471110ad1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 424.18 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GHC_GATE"
+		(shape bidirectional)
+		(at 439.42 114.3 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "999d3daa-7302-523b-b244-2d7930e93149")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 439.42 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_DRV_ENABLE"
+		(shape bidirectional)
+		(at 44.45 143.51 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "9d72b9ec-dc45-56d8-8bcf-8d44302bae76")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 120.65 168.91 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "9f389270-999d-5460-a95c-123a09a00df3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_NTC"
+		(shape bidirectional)
+		(at 547.37 280.67 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "a0ac23bc-3cb4-56cb-bb90-4747869fb983")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 547.37 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_V"
+		(shape bidirectional)
+		(at 120.65 107.95 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "a198a662-ad38-5bc7-b323-26170d306ba6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_PWM_A"
+		(shape bidirectional)
+		(at 44.45 113.03 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "a1ed301b-e3ad-5bde-83f3-e227cce34f8a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GHA_GATE"
+		(shape bidirectional)
+		(at 246.38 114.3 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "a666033a-6dc2-51de-8e01-40fa1f76df80")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 246.38 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_nCS"
+		(shape bidirectional)
+		(at 44.45 153.67 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "a6e99b2b-9047-562a-a6eb-8d8404a0b81c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV_MISO"
+		(shape bidirectional)
+		(at 44.45 168.91 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "a8d56c9e-814e-5561-b9b6-89d86bd7c0a1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 185.42 158.75 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "a9df1244-743d-588c-b72e-cc2dca60d6c7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 185.42 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV_FAULT_N"
+		(shape bidirectional)
+		(at 44.45 173.99 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "aad525c1-3557-5288-b7bc-28c81f724127")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape bidirectional)
+		(at 44.45 77.47 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "aceba29f-e8f7-5fd4-b101-e44d32e47a82")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GLA"
+		(shape bidirectional)
+		(at 231.14 199.39 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "b12aea94-fb69-531c-bf60-2c54696892c1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_A"
+		(shape bidirectional)
+		(at 44.45 107.95 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "b63c0188-63cf-5ffc-895d-7f2a21ba95f4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape bidirectional)
+		(at 106.68 259.08 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "b8e25bd2-17bb-52e2-a5fa-9aa20e3a58d8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 106.68 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 397.51 383.54 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "bc09bab8-8269-557c-a0ff-cf4500ef93b4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 397.51 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_V"
+		(shape bidirectional)
+		(at 342.9 144.78 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "bc806e4c-9e0e-5ee2-b1cc-e36f20ad000c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 35.56 307.34 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "bcfe8354-6e16-567a-a691-3a1a28474084")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.56 307.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_CPL"
+		(shape bidirectional)
+		(at 44.45 92.71 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "c14467f5-7fdd-5fc4-bfc6-7515aa7effcc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_IB"
+		(shape bidirectional)
+		(at 382.27 345.44 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "c1e2bd6d-fe60-583d-9b99-5fd7d4e615c4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 382.27 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GLA"
+		(shape bidirectional)
+		(at 120.65 87.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "c3dd3f81-341a-5e21-881b-c6354df818cc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 120.65 148.59 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "c4d984f8-78e2-5d25-ac1c-d2c88559cac6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 120.65 173.99 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "c5879bc3-2764-5389-a8ae-28447090b16e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 275.59 288.29 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "c6b83122-1475-5b33-8f07-dba418fef6cc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 275.59 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_VCP"
+		(shape bidirectional)
+		(at 106.68 228.6 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "cc7ce9cf-72a4-59ab-9cbc-768c55bb7d86")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 106.68 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GHC"
+		(shape bidirectional)
+		(at 424.18 87.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "cda82e7f-01e3-5fe3-b908-28aabf8c13d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 424.18 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_PWM_C"
+		(shape bidirectional)
+		(at 44.45 123.19 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "ce06f371-42e7-503a-b791-d22247a33683")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_LSC"
+		(shape bidirectional)
+		(at 439.42 252.73 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "ce8f98d7-60da-5b14-ab15-6aa1d70c7b25")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 439.42 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_SOA"
+		(shape bidirectional)
+		(at 120.65 153.67 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "cefbb1c6-add4-5def-b63d-7c3dba126441")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DRV_MOSI"
+		(shape bidirectional)
+		(at 44.45 163.83 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "d17be8b0-c33d-516f-a07d-fe16c124e9b1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_SOB"
+		(shape bidirectional)
+		(at 120.65 158.75 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "d28b4dd5-97e6-5919-8040-8606a1cd57ae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GLA_GATE"
+		(shape bidirectional)
+		(at 251.46 199.39 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "d38e115b-96ec-520b-a294-04a0ed2eebaa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 251.46 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_A"
+		(shape bidirectional)
+		(at 35.56 328.93 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "d4d3963b-a7aa-5b72-b2bb-dce599f12e3f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.56 328.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_LSC"
+		(shape bidirectional)
+		(at 120.65 143.51 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "d59bf04d-0a86-5181-9a3a-876d8e279331")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_W"
+		(shape bidirectional)
+		(at 120.65 133.35 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "da43b824-1f90-5ef6-8808-648801106319")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GHC"
+		(shape bidirectional)
+		(at 120.65 128.27 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "dbc0ae36-e173-5bad-bf49-b0f1e1e0c87b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_SOB"
+		(shape bidirectional)
+		(at 351.79 345.44 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "dcbf7af9-ca18-5507-8040-b924afd4ff67")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 351.79 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_CPL"
+		(shape bidirectional)
+		(at 35.56 259.08 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "de036875-08b7-5d49-bdd5-6d2fd137ef2e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.56 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GHB_GATE"
+		(shape bidirectional)
+		(at 347.98 87.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "dfaf2790-09f9-5344-b440-4491882b65b0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 347.98 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_SOC"
+		(shape bidirectional)
+		(at 120.65 163.83 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "e16676fa-91c7-50be-bc68-9e67332170d3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GHC_GATE"
+		(shape bidirectional)
+		(at 444.5 87.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "e4c0515e-d9f7-53de-b230-af382c046465")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 444.5 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 287.02 383.54 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "e7dfeb16-15c0-532f-b926-7abfd72ffa16")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 287.02 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_NTC_RAW"
+		(shape bidirectional)
+		(at 532.13 251.46 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "ea02a3cf-d22f-53c5-90d9-0a69bbcfe848")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 532.13 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_U"
+		(shape bidirectional)
+		(at 534.67 91.44 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "ed628d0d-0793-51ff-9548-ef91436934fa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 534.67 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_nCS"
+		(shape bidirectional)
+		(at 171.45 257.81 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "ed95dfd3-852e-5f8b-98d2-c1d4da5fefbe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.45 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape input)
+		(at 372.11 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "efaf84c4-989c-4938-9a0e-c07d3aeac621")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 379.9938 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "M3_VCP"
+		(shape bidirectional)
+		(at 44.45 97.79 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "f2a21299-067d-5ed9-ad89-1800e0f86ed6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.45 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_LSA"
+		(shape bidirectional)
+		(at 120.65 92.71 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "f4684b8e-cc4f-59dd-adb4-3580be36ec3b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_U"
+		(shape bidirectional)
+		(at 120.65 82.55 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "f77c496d-b6b9-5265-9a60-6e01948e547e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_LSA"
+		(shape bidirectional)
+		(at 275.59 246.38 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "fd84d563-c17c-5cb7-ab0e-85ee45d47d81")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 275.59 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "M3_GLB_GATE"
+		(shape bidirectional)
+		(at 342.9 222.25 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "fdcecb40-1647-5d93-ab57-2e6bcc80d792")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 342.9 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 372.11 271.78 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fe23f3f8-7f16-4792-ad87-d26660d0c0bf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 378.9657 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 185.42 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "01476415-6f7d-51fe-8b8f-7dd1ba8156b2")
+		(property "Reference" "R66"
+			(at 190.5 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 190.5 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 185.42 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 185.42 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 185.42 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "474ddd92-515c-5bf1-9eb9-6bd5815a3f64")
+		)
+		(pin "2"
+			(uuid "d91a1340-2a51-576e-93d8-7a97618efee2")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R66")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:CSD19532Q5B")
+		(at 468.63 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "028be931-e6c4-5c9c-9568-feb2e20fb1fe")
+		(property "Reference" "Q18"
+			(at 480.06 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CSD19532Q5B"
+			(at 480.06 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FluxFootprints:TI_CSD19532Q5B_Q5B_8PhysicalPins"
+			(at 468.63 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd19532q5b.pdf"
+			(at 468.63 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 468.63 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Custom TI Q5B land pattern from datasheet7.2, pins1-3 source4gate5-8 contiguous drain. Stencil/windows provisional."
+			(at 468.63 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "3452524f-48a3-5e40-9e1f-0e8da527ebc3")
+		)
+		(pin "1"
+			(uuid "7c8f0968-dc1f-54ef-9dc0-4fde625b2fed")
+		)
+		(pin "2"
+			(uuid "a3cca545-182b-5da1-a022-28c61bb782ac")
+		)
+		(pin "3"
+			(uuid "2453df6e-761d-5185-98d0-2884e3b66b52")
+		)
+		(pin "5"
+			(uuid "0c046985-a6f2-5a49-a7f2-885560a37b94")
+		)
+		(pin "6"
+			(uuid "cac5fb6d-1965-597a-abd6-941ee693bfe6")
+		)
+		(pin "7"
+			(uuid "eb48bd52-7610-504d-9f8a-4d931fa6fc29")
+		)
+		(pin "8"
+			(uuid "e3a2a8cb-21fb-5109-92d1-d55e9ee1c087")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "Q18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 246.38 237.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e573d15-38c1-5bf6-ac77-019f6022b0f6")
+		(property "Reference" "R70"
+			(at 251.46 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 251.46 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 246.38 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 246.38 237.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 246.38 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "311d842d-ca79-5798-a2cb-2d3fa3c40c1b")
+		)
+		(pin "2"
+			(uuid "7dab2ca9-2799-5702-b5c1-764167c3c63f")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R70")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:CSD19532Q5B")
+		(at 372.11 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18ca7345-819d-54aa-81fa-075cc518c9cc")
+		(property "Reference" "Q16"
+			(at 383.54 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CSD19532Q5B"
+			(at 383.54 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FluxFootprints:TI_CSD19532Q5B_Q5B_8PhysicalPins"
+			(at 372.11 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd19532q5b.pdf"
+			(at 372.11 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 372.11 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Custom TI Q5B land pattern from datasheet7.2, pins1-3 source4gate5-8 contiguous drain. Stencil/windows provisional."
+			(at 372.11 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "94dddbcf-0c9a-5f74-93aa-f362b07dbb34")
+		)
+		(pin "1"
+			(uuid "51b8c4ae-e69f-53ca-9d1a-d06373ff1fe7")
+		)
+		(pin "2"
+			(uuid "06e982cc-2a93-58d9-ad0b-28ddbccccd70")
+		)
+		(pin "3"
+			(uuid "0a74e857-a9df-5617-a9d7-4c4846c2642c")
+		)
+		(pin "5"
+			(uuid "c377ea8a-f71d-58f2-84b3-780ac34e2842")
+		)
+		(pin "6"
+			(uuid "7c2a092f-7080-5d4d-aad9-40763cb749c3")
+		)
+		(pin "7"
+			(uuid "05cc980c-fb59-57eb-a6a8-c8ae55785574")
+		)
+		(pin "8"
+			(uuid "99c0d50d-3f70-55cb-91da-dc74c05a16bd")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "Q16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:DRV8323SRTAR")
+		(at 82.55 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "228733b2-8c02-5631-b235-12a6c20f4427")
+		(property "Reference" "U6"
+			(at 82.55 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DRV8323SRTAR / WQFN40+EP"
+			(at 82.55 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FluxFootprints:Package_DFN_QFN__QFN-40-1EP_6x6mm_P0.5mm_EP4.6x4.6mm"
+			(at 82.55 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv8323.pdf"
+			(at 82.55 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 82.55 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "RTA40 candidate:6x6mm body0.5mm pitch4.6mm exposed land; pin41 GND. Confirm assembly thermal via/stencil design."
+			(at 82.55 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "5be0cae7-b23a-5a73-ae23-a78996a52893")
+		)
+		(pin "5"
+			(uuid "4f71279b-7bb8-5420-8344-69cf74d265c1")
+		)
+		(pin "2"
+			(uuid "a7f0eee3-dc60-5b0b-a6c2-7c8a24493950")
+		)
+		(pin "1"
+			(uuid "7c9409d1-e1b1-53c6-8f58-4a0c5bd2f6b0")
+		)
+		(pin "3"
+			(uuid "945e86b1-9d0c-5a6e-a96c-e2b7f9632c08")
+		)
+		(pin "33"
+			(uuid "fbcdaed5-eb85-5bec-b4e3-0455c18c47dc")
+		)
+		(pin "24"
+			(uuid "3fed7091-629d-5648-b41a-85b9910fe994")
+		)
+		(pin "34"
+			(uuid "2e4ee263-0844-57ac-aee8-4b493a6c8eb5")
+		)
+		(pin "36"
+			(uuid "d4527dd7-4234-56e3-b3fa-348a1185cb50")
+		)
+		(pin "38"
+			(uuid "f34558e3-0f89-5759-844a-a9a2e6dccb8c")
+		)
+		(pin "35"
+			(uuid "84955e02-be69-5b77-90a8-a844872cfd14")
+		)
+		(pin "37"
+			(uuid "e855d895-f287-51b9-ba06-e720a4683f04")
+		)
+		(pin "39"
+			(uuid "672e1c08-d14b-59e8-bc9d-26adfe450c49")
+		)
+		(pin "30"
+			(uuid "ac606186-1ab9-542f-8e13-8853d1fac0dd")
+		)
+		(pin "31"
+			(uuid "ebdc7ba1-e993-5dd4-a1b7-044f1ff0432f")
+		)
+		(pin "29"
+			(uuid "a4a220c2-867c-5f24-9e39-f34a8dd2a2f9")
+		)
+		(pin "28"
+			(uuid "462d5f67-adf2-51e9-8fac-b3626d041904")
+		)
+		(pin "27"
+			(uuid "d3868f48-249b-5572-b6f7-05fee5ae1436")
+		)
+		(pin "26"
+			(uuid "863ba3e2-c38e-5a7a-ad81-2322a17ea722")
+		)
+		(pin "25"
+			(uuid "9b5d8449-52c4-5700-8df7-88b3aa7176ed")
+		)
+		(pin "32"
+			(uuid "e031bb58-e984-5fe2-9f1f-cfed7cc11bd0")
+		)
+		(pin "6"
+			(uuid "fe3db27c-300a-59d2-ad8b-8ed787ce4ccf")
+		)
+		(pin "7"
+			(uuid "3c6c7f78-4fe6-5eb1-ae2a-a42aab24707e")
+		)
+		(pin "8"
+			(uuid "453f7497-fc2d-5e1e-b6fe-cddf0e447e5a")
+		)
+		(pin "9"
+			(uuid "1ffb2380-4cc0-52eb-8553-438fad6d152f")
+		)
+		(pin "10"
+			(uuid "449d5402-2b30-5f1b-b2ea-321319b2d7ec")
+		)
+		(pin "15"
+			(uuid "4e0b3bda-14b5-521b-b580-d68f1ee19e0a")
+		)
+		(pin "14"
+			(uuid "6f227e87-b537-5008-958e-35b39adcd409")
+		)
+		(pin "13"
+			(uuid "722bcb67-c538-5081-96c0-752a5ab58f6b")
+		)
+		(pin "12"
+			(uuid "ce7c5cba-23cc-55c3-8078-fa007b8bbf80")
+		)
+		(pin "11"
+			(uuid "60f000ac-fc32-568f-97fc-e13835e290e4")
+		)
+		(pin "16"
+			(uuid "65f0a7e0-bd85-5cde-9078-e1676fccae78")
+		)
+		(pin "17"
+			(uuid "b9c4ff11-b765-5894-ba93-6f26dc0677d5")
+		)
+		(pin "18"
+			(uuid "137c27e8-1cd2-5f2f-addf-3ac0688b9ac0")
+		)
+		(pin "19"
+			(uuid "41f08829-0987-5b90-a013-c9d897eca344")
+		)
+		(pin "20"
+			(uuid "615741c1-aacb-5904-99a4-ec30d21ec2c6")
+		)
+		(pin "23"
+			(uuid "7d8d8f4a-1f41-5a62-92e8-f85938c5e7db")
+		)
+		(pin "22"
+			(uuid "a8645253-06a4-5193-907e-cc63cee4a640")
+		)
+		(pin "21"
+			(uuid "2b44b956-2450-5c4a-bccd-3fe65460abef")
+		)
+		(pin "40"
+			(uuid "f00fe24a-ef4b-5d6b-96df-9eac4e613857")
+		)
+		(pin "41"
+			(uuid "b00e8f25-120b-57f1-b6bd-703c305ffe09")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:CSD19532Q5B")
+		(at 372.11 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "25f82034-10b2-5044-813d-6f4a3b48e9a4")
+		(property "Reference" "Q15"
+			(at 383.54 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CSD19532Q5B"
+			(at 383.54 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FluxFootprints:TI_CSD19532Q5B_Q5B_8PhysicalPins"
+			(at 372.11 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd19532q5b.pdf"
+			(at 372.11 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 372.11 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Custom TI Q5B land pattern from datasheet7.2, pins1-3 source4gate5-8 contiguous drain. Stencil/windows provisional."
+			(at 372.11 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "e9950aec-eb40-5f96-8852-a3ffe0538264")
+		)
+		(pin "1"
+			(uuid "052f7ae7-a245-5a98-9414-68a18d614071")
+		)
+		(pin "2"
+			(uuid "bdc798f5-e3db-5198-a541-a9149a34656b")
+		)
+		(pin "3"
+			(uuid "0deb4f96-f7c8-5116-b061-ca79a6c28664")
+		)
+		(pin "5"
+			(uuid "82f30a38-2ffc-521e-9f11-0cb857d648f3")
+		)
+		(pin "6"
+			(uuid "a60a8d0f-ec3a-52f9-b17e-ff59029531e2")
+		)
+		(pin "7"
+			(uuid "3292460a-fd59-5bcf-b81f-29897ace69c8")
+		)
+		(pin "8"
+			(uuid "3fbedb98-aec9-584e-9735-fa7fc99d3d8c")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "Q15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:C")
+		(at 35.56 243.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "261577df-e454-575a-ad90-1963d81de29d")
+		(property "Reference" "C46"
+			(at 40.64 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47n 100V"
+			(at 40.64 246.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FluxFootprints:Capacitor_SMD__C_0805_2012Metric"
+			(at 35.56 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 35.56 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db577bc4-2f0a-5b94-b337-604574800e26")
+		)
+		(pin "2"
+			(uuid "360c53fb-7aeb-597f-9cb8-b2264414e394")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "C46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 439.42 199.39 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "34e002c5-34de-5794-a3ec-748bb6bba857")
+		(property "Reference" "R81"
+			(at 439.42 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7R / tune"
+			(at 439.42 204.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 439.42 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 439.42 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 439.42 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 439.42 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7060a12d-c11d-5430-b0c2-d328aedf3539")
+		)
+		(pin "2"
+			(uuid "58c5bb78-c569-5fc1-b7b8-fbfc6c915361")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R81")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:C")
+		(at 106.68 292.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "36795bc5-8607-52d0-b8c5-65f1fab51232")
+		(property "Reference" "C50"
+			(at 111.76 290.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n 100V"
+			(at 111.76 294.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FluxFootprints:Capacitor_SMD__C_0805_2012Metric"
+			(at 106.68 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 106.68 292.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 106.68 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9548dc67-93b3-5cac-a24d-eed0bc4c9300")
+		)
+		(pin "2"
+			(uuid "98e256d5-847e-503f-a9b1-96cf91315f46")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "C50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 439.42 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "385ca7b1-de75-5720-ba22-baa680f927c5")
+		(property "Reference" "R80"
+			(at 444.5 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 444.5 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 439.42 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 439.42 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 439.42 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 439.42 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7c93ece-77f7-5c85-9b74-f75f03df936c")
+		)
+		(pin "2"
+			(uuid "aaf7ef75-4afd-5b58-a979-f6670b09397b")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R80")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:C")
+		(at 547.37 295.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3b67d0ec-946d-5fa2-993a-4f795deafeab")
+		(property "Reference" "C56"
+			(at 552.45 294.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n 10V"
+			(at 552.45 298.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 547.37 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 547.37 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 547.37 295.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 547.37 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e82fbcba-ae8c-57e2-a5b8-6887feb9176c")
+		)
+		(pin "2"
+			(uuid "be041d85-d080-5340-a98c-a62626926279")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "C56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:C")
+		(at 510.54 368.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3b6d28eb-44a1-534f-8305-037ac0c8b205")
+		(property "Reference" "C55"
+			(at 515.62 367.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1n C0G"
+			(at 515.62 370.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 510.54 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 510.54 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 510.54 368.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 510.54 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b63dec4-5439-5ebb-b5f9-2ab7a25a5a0b")
+		)
+		(pin "2"
+			(uuid "6bd5014f-16e7-5a20-97e2-86ab1a157682")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "C55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:C")
+		(at 35.56 344.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "448b8c9e-3fb7-5a5c-bdc6-5e941127078b")
+		(property "Reference" "C48"
+			(at 40.64 342.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n 10V"
+			(at 40.64 346.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 35.56 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 344.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 35.56 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55677450-a3eb-50e1-80c7-41bc4a1d2bed")
+		)
+		(pin "2"
+			(uuid "05c0b434-ef89-5fba-8a24-489ab1bf4e01")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "C48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 185.42 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "45935783-ad11-569e-9f43-910006edc302")
+		(property "Reference" "R64"
+			(at 190.5 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 190.5 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 185.42 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 185.42 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 185.42 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "081dfe86-3b40-563f-9cc4-2a63aff587f6")
+		)
+		(pin "2"
+			(uuid "5f20def7-6182-5e72-b73a-56787b2c2a0d")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 468.63 261.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "45e16ec2-b601-5fed-9d37-1ef51de59045")
+		(property "Reference" "R83"
+			(at 473.71 260.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2m 1% >=3W / TBD"
+			(at 473.71 264.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FluxFootprints:Resistor_SMD__R_2512_6332Metric"
+			(at 468.63 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 468.63 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 468.63 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 468.63 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "344d6025-0f9a-5bf9-a22b-c6e5e1725228")
+		)
+		(pin "2"
+			(uuid "222b0d4e-477d-580e-baa8-51c76e1c1ef2")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R83")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 372.11 261.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b32fee5-4056-5b8c-8b59-0ae63afcd10c")
+		(property "Reference" "R78"
+			(at 377.19 260.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2m 1% >=3W / TBD"
+			(at 377.19 264.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FluxFootprints:Resistor_SMD__R_2512_6332Metric"
+			(at 372.11 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 372.11 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 372.11 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 372.11 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c6825a6c-adfc-5b14-844b-2c5bdfd15d4e")
+		)
+		(pin "2"
+			(uuid "19111dcb-9acb-5bb8-b870-724474fc41e3")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R78")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 439.42 87.63 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b709085-f58e-5142-ae9c-54553d6f5856")
+		(property "Reference" "R79"
+			(at 439.42 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7R / tune"
+			(at 439.42 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 439.42 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 439.42 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 439.42 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 439.42 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4bffd0fc-25f5-517a-917c-81a0e058bddd")
+		)
+		(pin "2"
+			(uuid "6c1448ad-cbdd-535f-86d6-bc214f30e8d7")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R79")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 342.9 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56acbfdb-fd19-584d-9e0b-b11fda719063")
+		(property "Reference" "R74"
+			(at 347.98 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 347.98 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 342.9 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 342.9 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 342.9 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 342.9 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe3da663-9539-5995-bb05-c86a373e0f67")
+		)
+		(pin "2"
+			(uuid "0853382d-62e8-51bd-acd7-cca6e9c74f2c")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R74")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 342.9 199.39 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "649099bc-b771-5218-9d82-6171cfeacbcf")
+		(property "Reference" "R75"
+			(at 342.9 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7R / tune"
+			(at 342.9 204.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 342.9 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 342.9 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 342.9 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 342.9 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94eacf0b-ba82-5420-9930-016db9eba28b")
+		)
+		(pin "2"
+			(uuid "1bb05aac-257b-559f-85dd-2b3a905e3e0f")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R75")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:C")
+		(at 106.68 344.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "669d4509-24f2-5841-a476-e77770c55e7c")
+		(property "Reference" "C51"
+			(at 111.76 342.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220u 63V / ESR TBD"
+			(at 111.76 346.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:CP_Elec_10x10.5"
+			(at 106.68 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 106.68 344.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "SMT candidate EEEFK1J221AQ. Manufacturer standard land pattern; ripple-current and thermal qualification pending."
+			(at 106.68 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85aa7ec2-3b24-50f5-a0b9-b28caf30ff5c")
+		)
+		(pin "2"
+			(uuid "3345274e-06fa-5b1d-9320-f05c3eaa87b3")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "C51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 478.79 345.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6b2e5e79-acec-5bdd-bbe9-d5c90f00ef72")
+		(property "Reference" "R84"
+			(at 478.79 340.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R"
+			(at 478.79 350.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 478.79 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 478.79 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 478.79 345.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 478.79 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55315985-5015-52f0-b599-044b14cab6f6")
+		)
+		(pin "2"
+			(uuid "e4154cea-d1d3-5644-ae66-0b4a348d5df5")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R84")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 342.9 237.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6d2f232d-d3a4-5eb0-aa0b-f9c3f793793f")
+		(property "Reference" "R76"
+			(at 347.98 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 347.98 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 342.9 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 342.9 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 342.9 237.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 342.9 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "29676c20-fcbf-5b44-832b-8a496df4ec5b")
+		)
+		(pin "2"
+			(uuid "79637243-5e06-5ad8-824c-85a9b7d0e79b")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 439.42 237.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e1876b8-80ca-55bd-b2cb-44fb3c1f439d")
+		(property "Reference" "R82"
+			(at 444.5 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 444.5 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 439.42 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 439.42 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 439.42 237.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 439.42 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0d31a95-eb0c-5abd-859d-73a8018816b9")
+		)
+		(pin "2"
+			(uuid "533b239f-78a0-58b2-8d68-fc96ab4587ce")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R82")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:CSD19532Q5B")
+		(at 275.59 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7eb0a2fe-6d89-5c76-bc5f-6a74cfb2d4c7")
+		(property "Reference" "Q13"
+			(at 287.02 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CSD19532Q5B"
+			(at 287.02 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FluxFootprints:TI_CSD19532Q5B_Q5B_8PhysicalPins"
+			(at 275.59 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd19532q5b.pdf"
+			(at 275.59 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 275.59 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Custom TI Q5B land pattern from datasheet7.2, pins1-3 source4gate5-8 contiguous drain. Stencil/windows provisional."
+			(at 275.59 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "a995395b-1fd1-5dad-a7eb-cc0e0ac7aec1")
+		)
+		(pin "1"
+			(uuid "727b0ad1-480c-51df-acab-1363d26230e1")
+		)
+		(pin "2"
+			(uuid "7c281751-213d-5ac5-a631-d3d051dd015a")
+		)
+		(pin "3"
+			(uuid "93df2b71-7ae5-563c-b93e-02e16ef44336")
+		)
+		(pin "5"
+			(uuid "4e934c61-87ac-5c07-a163-e0b557b38e30")
+		)
+		(pin "6"
+			(uuid "c6bc0408-324d-5e43-9307-9ce94ff8e207")
+		)
+		(pin "7"
+			(uuid "faadf24e-31a4-5260-aa49-83728ae6b84b")
+		)
+		(pin "8"
+			(uuid "c4ab47a4-e9df-552a-a229-5166376353aa")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "Q13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:CSD19532Q5B")
+		(at 468.63 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "83fadab8-eef0-5fe7-874f-81ef4c7c6508")
+		(property "Reference" "Q17"
+			(at 480.06 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CSD19532Q5B"
+			(at 480.06 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FluxFootprints:TI_CSD19532Q5B_Q5B_8PhysicalPins"
+			(at 468.63 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd19532q5b.pdf"
+			(at 468.63 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 468.63 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Custom TI Q5B land pattern from datasheet7.2, pins1-3 source4gate5-8 contiguous drain. Stencil/windows provisional."
+			(at 468.63 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "eb33761e-7618-5e22-bab7-56018e2e60f1")
+		)
+		(pin "1"
+			(uuid "f66ac463-5eb9-5f21-8397-4eff2b4a0bed")
+		)
+		(pin "2"
+			(uuid "1e15ba12-2fc6-5e2d-8899-87362d845ca5")
+		)
+		(pin "3"
+			(uuid "abcf6cc4-a543-58f8-95d4-ba4ead7f057b")
+		)
+		(pin "5"
+			(uuid "ffee26a3-d76d-5a25-afab-09e22809f02d")
+		)
+		(pin "6"
+			(uuid "6cd79fc9-57b6-54b2-86f0-3764672cc65b")
+		)
+		(pin "7"
+			(uuid "85937f01-b12d-55e5-989c-068bc838d2d3")
+		)
+		(pin "8"
+			(uuid "65c76c10-a1a1-5a11-85bd-04164ffa7b9d")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "Q17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:C")
+		(at 35.56 292.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "868639cc-dc84-5821-b5e4-218e30ad9ce4")
+		(property "Reference" "C47"
+			(at 40.64 290.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u 10V"
+			(at 40.64 294.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 35.56 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 292.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 35.56 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "575bfedf-c4e1-51d8-ae7a-7f9c723f200f")
+		)
+		(pin "2"
+			(uuid "69cf3ca0-894c-5106-a907-2cfbd7c0dd6e")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "C47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 342.9 87.63 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8916943a-32e7-5e64-bce3-0cf881641b3a")
+		(property "Reference" "R73"
+			(at 342.9 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7R / tune"
+			(at 342.9 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 342.9 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 342.9 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 342.9 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 342.9 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8dd2ed05-3ddc-52dd-8c42-c9c505e44343")
+		)
+		(pin "2"
+			(uuid "97ebec5d-695f-5a98-8c3d-f4c794bf7221")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R73")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 275.59 261.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8f4b985e-e19e-52ec-8bc6-4a885b23d667")
+		(property "Reference" "R72"
+			(at 280.67 260.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2m 1% >=3W / TBD"
+			(at 280.67 264.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FluxFootprints:Resistor_SMD__R_2512_6332Metric"
+			(at 275.59 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 275.59 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 275.59 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0a25b03b-a9db-517c-99d7-ffc7113a3157")
+		)
+		(pin "2"
+			(uuid "6e744dd9-66b2-55fb-887a-80a460a7daa1")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R72")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 246.38 199.39 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9bc92228-aee0-526e-a4e3-3dc62fac90dd")
+		(property "Reference" "R69"
+			(at 246.38 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7R / tune"
+			(at 246.38 204.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 246.38 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 246.38 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 246.38 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "808ffb0e-cffc-5693-a2c4-846c82af931a")
+		)
+		(pin "2"
+			(uuid "6305c3ef-70fd-5a94-a0a5-9875b116b5e8")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 185.42 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a6bde50e-f0df-5154-a583-976f555a881f")
+		(property "Reference" "R65"
+			(at 190.5 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 190.5 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 185.42 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 185.42 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 185.42 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ba36454-fb2a-581b-a896-60a36b19006a")
+		)
+		(pin "2"
+			(uuid "43d1e241-6b32-5a5a-89ac-3ec5586275a3")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 246.38 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa7f6f6d-6ba3-5a77-be37-282ad44ed603")
+		(property "Reference" "R68"
+			(at 251.46 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 251.46 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 246.38 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38419146-ae9e-5512-9a5e-5e6bc3bbcb5b")
+		)
+		(pin "2"
+			(uuid "78bfe598-2d94-51dc-88cd-1177679b5064")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R68")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 246.38 87.63 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "adaef90f-d5d7-5c92-84a6-5425c74491db")
+		(property "Reference" "R67"
+			(at 246.38 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7R / tune"
+			(at 246.38 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 246.38 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 246.38 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 246.38 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf5c8bc4-ca5d-5fc7-9557-d1d0f85aadee")
+		)
+		(pin "2"
+			(uuid "c3671840-088e-50b4-8d19-24931077a58c")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R67")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:C")
+		(at 171.45 344.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b4c7eaaa-3cd3-55c3-9c13-586cc569e04f")
+		(property "Reference" "C52"
+			(at 176.53 342.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2u 100V X7R"
+			(at 176.53 346.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FluxFootprints:Capacitor_SMD__C_1210_3225Metric"
+			(at 171.45 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 344.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 171.45 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1544b542-23b9-542b-8779-80ecea5e9808")
+		)
+		(pin "2"
+			(uuid "4e87f19c-83e2-595a-ac89-6e8e7708d756")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "C52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 547.37 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b70b5fb8-068d-5781-ae99-e1d39c975dff")
+		(property "Reference" "R85"
+			(at 552.45 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k 1%"
+			(at 552.45 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 547.37 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 547.37 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 547.37 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 547.37 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c4808c0-4ebc-5308-b1dc-3167d743185d")
+		)
+		(pin "2"
+			(uuid "8205ae53-f3c6-56c7-b5aa-9e2947052f63")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R85")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:Conn03")
+		(at 553.72 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b8363a35-c3d5-50b5-b76c-c47263d5f566")
+		(property "Reference" "J10"
+			(at 553.72 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 553.72 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_AMASS:AMASS_MR30PW-M_1x03_P3.50mm_Horizontal"
+			(at 553.72 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 553.72 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 553.72 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Provisional soldered motor leads; 2.4mm finished holes, pitch7.2mm. Wire gauge, strain relief and 30A thermal qualification required."
+			(at 553.72 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b80dc5c8-35e3-536e-9d99-f5e78a6c117e")
+		)
+		(pin "2"
+			(uuid "af7e7471-5555-5046-acf2-e443f8cdd952")
+		)
+		(pin "3"
+			(uuid "85a3ff6c-2944-50b5-b0a7-744ab07ba4e6")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:C")
+		(at 106.68 243.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b9a0abf6-e7f6-5934-af29-eef92db6f0c0")
+		(property "Reference" "C49"
+			(at 111.76 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u 25V"
+			(at 111.76 246.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FluxFootprints:Capacitor_SMD__C_0805_2012Metric"
+			(at 106.68 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 106.68 243.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 106.68 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c5e0b9e2-1c72-5590-81e3-af0d56d2c36c")
+		)
+		(pin "2"
+			(uuid "372e9506-e415-5411-a34c-4d7140f2a557")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "C49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:Conn02")
+		(at 553.72 207.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6fa00f3-84c7-52e4-ba78-b2cade7f4f99")
+		(property "Reference" "J11"
+			(at 553.72 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3 NTC"
+			(at 553.72 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal"
+			(at 553.72 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 553.72 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 553.72 207.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 553.72 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1232ca3-d5ed-5821-8ccd-3dcf1a2dee68")
+		)
+		(pin "2"
+			(uuid "f80b1491-3dca-5fa9-a787-65517f8ec1c4")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 256.54 345.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c92595cf-0717-500c-90c1-d89d9596edd2")
+		(property "Reference" "R71"
+			(at 256.54 340.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R"
+			(at 256.54 350.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 256.54 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 256.54 345.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 256.54 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c849fea-f8e0-5f12-b9e6-9f43c59c08c2")
+		)
+		(pin "2"
+			(uuid "ed481f53-3516-5ba7-8b8f-e235ea266c1b")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R71")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:C")
+		(at 397.51 368.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cd22a610-68ce-52e2-b24a-14aea131cce4")
+		(property "Reference" "C54"
+			(at 402.59 367.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1n C0G"
+			(at 402.59 370.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 397.51 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 397.51 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 397.51 368.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 397.51 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "01c0f9b7-12df-55d6-9f81-4a31ccc3c7e9")
+		)
+		(pin "2"
+			(uuid "b613907c-79cc-5ec6-941c-0680e45f94fa")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "C54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 367.03 345.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d145ac19-f663-55b8-ba38-d3a69c21a17c")
+		(property "Reference" "R77"
+			(at 367.03 340.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R"
+			(at 367.03 350.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 367.03 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 367.03 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 367.03 345.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 367.03 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5b7a4705-7daa-5f21-a34f-084038d15603")
+		)
+		(pin "2"
+			(uuid "0146e17c-3ef3-5754-86e5-5f30fdadb5da")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R77")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:CSD19532Q5B")
+		(at 275.59 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dc81c2e1-c9eb-5f5d-bc1c-abab26e84016")
+		(property "Reference" "Q14"
+			(at 287.02 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CSD19532Q5B"
+			(at 287.02 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FluxFootprints:TI_CSD19532Q5B_Q5B_8PhysicalPins"
+			(at 275.59 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/csd19532q5b.pdf"
+			(at 275.59 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 275.59 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Custom TI Q5B land pattern from datasheet7.2, pins1-3 source4gate5-8 contiguous drain. Stencil/windows provisional."
+			(at 275.59 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "98c9959f-b2cc-546f-9ee8-e608bb02d670")
+		)
+		(pin "1"
+			(uuid "df5295be-18d6-5576-ace6-22873a122e00")
+		)
+		(pin "2"
+			(uuid "cedd3282-e383-545e-ae27-e4b4989c4285")
+		)
+		(pin "3"
+			(uuid "f6e29752-8438-5ef6-abf3-217d79a5380f")
+		)
+		(pin "5"
+			(uuid "1da90f39-0a8d-511f-a454-35af94132f54")
+		)
+		(pin "6"
+			(uuid "8776a55d-deb6-51b5-8f51-dd8ec0f8cf91")
+		)
+		(pin "7"
+			(uuid "53db8a50-7a75-5672-aaad-bed8c2c9d932")
+		)
+		(pin "8"
+			(uuid "7a8899d7-9dee-597d-8e54-b1def7faf809")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "Q14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:C")
+		(at 287.02 368.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f612e35d-1214-585b-aebb-b73725b864df")
+		(property "Reference" "C53"
+			(at 292.1 367.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1n C0G"
+			(at 292.1 370.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 287.02 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 287.02 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 287.02 368.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 287.02 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "63ce2b53-1e69-5e35-b6b4-c23918ad70ce")
+		)
+		(pin "2"
+			(uuid "1c6f02ec-bea4-5758-aa18-9ce32826ce50")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "C53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 171.45 242.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f9262672-c165-5e0f-b4aa-aaf8ed5188c0")
+		(property "Reference" "R63"
+			(at 176.53 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 176.53 245.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 171.45 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 171.45 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3414261d-4c7a-5a5b-93d4-9a2cec404a2b")
+		)
+		(pin "2"
+			(uuid "fdde4986-d118-5c83-b2e5-2d6e5d200f67")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:R")
+		(at 547.37 251.46 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fd6d7653-282c-58ce-b210-587438e4a032")
+		(property "Reference" "R86"
+			(at 547.37 246.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 547.37 256.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 547.37 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 547.37 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 547.37 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 547.37 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8afc1006-327d-57c9-bb79-46217c9d78c3")
+		)
+		(pin "2"
+			(uuid "4277f266-1237-5642-8ce5-fc2bd8b2165f")
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b56d8abe-1146-55e3-98d8-51d95989f25f"
+					(reference "R86")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

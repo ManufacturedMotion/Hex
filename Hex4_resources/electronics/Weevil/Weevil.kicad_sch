@@ -1,0 +1,525 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5007d35f-26ba-53e0-bb33-cb701f4705e6")
+	(paper "A3")
+	(title_block
+		(title "Architecture and design assumptions")
+		(date "2026-09-06")
+		(rev "F - DRAFT")
+		(company "Flux | Three-motor FOC driver")
+		(comment 1 "Not released for PCB fabrication; see DESIGN_NOTES.md")
+		(comment 2 "36 V nominal / 42 V full-charge assumption; 15-30 A phase peak scenarios")
+	)
+	(lib_symbols)
+	(text "Global net labels connect every sheet. All ground symbols/labels are one electrical GND net."
+		(exclude_from_sim no)
+		(at 22.86 232.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "07f66e97-c547-505c-a1ea-8f2929a95bdf")
+	)
+	(text "Starting firmware rates: 24 kHz center-aligned PWM, 12 kHz FOC per motor (unverified)."
+		(exclude_from_sim no)
+		(at 21.59 73.66 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left)
+		)
+		(uuid "092bb4b3-6f4e-50ba-9332-ab9d50c571ea")
+	)
+	(text "2 mOhm x gain 20 = 40 mV/A. Zero current is nominally 1.65 V with VREF_DIV = 1."
+		(exclude_from_sim no)
+		(at 22.86 245.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "287e3d7d-27cc-5810-8b2d-fc5bc88d3057")
+	)
+	(text "15 A and 30 A peak PHASE current cases; continuous RMS and cooling remain TBD."
+		(exclude_from_sim no)
+		(at 21.59 67.31 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left)
+		)
+		(uuid "2daa1e77-71b6-5e00-bd8c-7c3a9fa4a3d8")
+	)
+	(text "Architecture and design assumptions"
+		(exclude_from_sim no)
+		(at 20.32 24.13 0)
+		(effects
+			(font
+				(size 3.175 3.175)
+			)
+			(justify left)
+		)
+		(uuid "336879d9-0bc6-574d-9efb-1c4199eeeb46")
+	)
+	(text "REV F - ENGINEERING DRAFT | STM32G474 + DRV8323S / LOW-SIDE SHUNTS"
+		(exclude_from_sim no)
+		(at 20.32 30.48 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left)
+		)
+		(uuid "3dd59196-7d46-56f6-bf2e-e6aac176b824")
+	)
+	(text "Open DESIGN_NOTES.md before using this draft. KiCad ERC and hardware validation are not completed."
+		(exclude_from_sim no)
+		(at 22.86 257.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3f0c5af6-243e-52b7-a4eb-ccf4711d0a0b")
+	)
+	(text "3 motors; 21 pole pairs; approximately 1600 RPM maximum rotor speed."
+		(exclude_from_sim no)
+		(at 21.59 54.61 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left)
+		)
+		(uuid "5356a988-a2e4-5248-9feb-e8fdcf44b196")
+	)
+	(text "PROJECT TARGETS"
+		(exclude_from_sim no)
+		(at 21.59 46.99 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+			(justify left)
+		)
+		(uuid "6c0c2c1e-123f-52d1-97b8-4e26a07358e9")
+	)
+	(text "The schematic is editable and self-contained. Custom symbols are embedded in each sheet."
+		(exclude_from_sim no)
+		(at 22.86 251.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b48dfac3-5672-5ae8-b582-77b283761bb9")
+	)
+	(text "FLUX / THREE-MOTOR BLDC FOC DRIVER"
+		(exclude_from_sim no)
+		(at 20.32 16.51 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left)
+		)
+		(uuid "c942e6af-31ea-54a1-a2d7-812d068810c5")
+	)
+	(text "Each channel: 1 x DRV8323S, 6 x MOSFETs, 3 x low-side shunts. No inline amplifiers."
+		(exclude_from_sim no)
+		(at 22.86 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dface9b2-8cf3-5579-80f0-29fa326f0c9b")
+	)
+	(text "36 V-class bus; 42 V assumes a fully charged 10S Li-ion pack."
+		(exclude_from_sim no)
+		(at 21.59 60.96 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left)
+		)
+		(uuid "f4915b31-e6be-5a83-b0d7-f138555d09fc")
+	)
+	(sheet
+		(at 22.86 173.99)
+		(size 111.76 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0068c122-486e-5358-9d41-ad4bac638b3f")
+		(property "Sheetname" "Motor 1 / three-phase bridge and low-side sensing"
+			(at 22.86 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "Motor_1.kicad_sch"
+			(at 22.86 212.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 148.59)
+		(size 165.1 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "320e9b74-2d5e-537a-9826-5f7701d64052")
+		(property "Sheetname" "CAN FD physical interface and 12 V fans"
+			(at 22.86 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "CAN_Fans.kicad_sch"
+			(at 22.86 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 148.59 173.99)
+		(size 111.76 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "61493ca3-95c3-5702-83a0-72a4bdda9139")
+		(property "Sheetname" "Motor 2 / three-phase bridge and low-side sensing"
+			(at 148.59 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "Motor_2.kicad_sch"
+			(at 148.59 212.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 271.78)
+		(size 364.49 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "73b94268-4032-53b4-b427-1ec8a661483b")
+		(property "Sheetname" "10S battery to onboard auxiliary rails"
+			(at 22.86 269.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "Battery_Converters.kicad_sch"
+			(at 22.86 287.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 223.52 101.6)
+		(size 165.1 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b182e0ae-fcfe-54d8-aea2-2b904af3346d")
+		(property "Sheetname" "STM32G474QE controller and interfaces"
+			(at 223.52 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "Controller.kicad_sch"
+			(at 223.52 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 273.05 173.99)
+		(size 111.76 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b56d8abe-1146-55e3-98d8-51d95989f25f")
+		(property "Sheetname" "Motor 3 / three-phase bridge and low-side sensing"
+			(at 273.05 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "Motor_3.kicad_sch"
+			(at 273.05 212.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 223.52 148.59)
+		(size 165.1 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d50b28ef-632c-53f4-bd95-5cc2b67594dd")
+		(property "Sheetname" "Encoder interfaces and analog monitoring"
+			(at 223.52 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "Feedback_IO.kicad_sch"
+			(at 223.52 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 22.86 101.6)
+		(size 165.1 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e6bedb0a-96a1-57bd-974f-56373fefebf0")
+		(property "Sheetname" "DC input and regulated logic power"
+			(at 22.86 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "Power_Input.kicad_sch"
+			(at 22.86 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Weevil"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

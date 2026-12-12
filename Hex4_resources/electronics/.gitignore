@@ -1,0 +1,9 @@
+*-backups/
+_autosave-*
+fp-info-cache
+~*.lck
+*.kicad_prl
+
+.history/
+# Fabrication Toolkit working exports. Archive released packages under releases/.
+production/
