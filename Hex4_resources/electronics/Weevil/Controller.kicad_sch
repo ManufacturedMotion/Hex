@@ -4212,6 +4212,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 288.29) (xy 240.03 298.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61f5649b-05c4-4aa9-96d8-8474444b5994")
+	)
+	(wire
+		(pts
 			(xy 87.63 346.71) (xy 87.63 356.87)
 		)
 		(stroke
@@ -4679,6 +4689,16 @@
 			(type default)
 		)
 		(uuid "ab916a12-77de-5fa8-a6cc-fd56ef4ba961")
+	)
+	(wire
+		(pts
+			(xy 240.03 278.13) (xy 240.03 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abb18cd8-b5e5-4754-ba81-25a80ba977cf")
 	)
 	(wire
 		(pts
@@ -7168,6 +7188,28 @@
 			)
 		)
 	)
+	(global_label "+5V"
+		(shape bidirectional)
+		(at 240.03 267.97 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "7e2acf5e-88a8-4cbb-b66c-c520ab8a41b9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 240.03 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "DRV_MISO"
 		(shape bidirectional)
 		(at 345.44 92.71 0)
@@ -8250,6 +8292,28 @@
 			)
 		)
 	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 240.03 298.45 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "d7533daf-1e2e-41fc-9609-e6bbbb250586")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 240.03 298.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "+3V3"
 		(shape bidirectional)
 		(at 160.02 370.84 0)
@@ -8861,7 +8925,7 @@
 			(uuid "ac8fe265-8cf9-42be-bf52-77d5116c20f9")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "R12")
 					(unit 1)
@@ -8952,7 +9016,7 @@
 			(uuid "97097dbd-b49e-4b6e-ac77-fe9148170e2f")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "R114")
 					(unit 1)
@@ -9043,7 +9107,7 @@
 			(uuid "a0d9972c-bc74-5470-a4d5-e3a75acf239e")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C17")
 					(unit 1)
@@ -9144,7 +9208,7 @@
 			(uuid "3aa0b16d-b6b4-505a-9398-0b6aad9369b4")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "J5")
 					(unit 1)
@@ -9611,7 +9675,7 @@
 			(uuid "652b4d23-16f7-58cc-82ac-561e556f13c9")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "U2")
 					(unit 1)
@@ -9702,7 +9766,7 @@
 			(uuid "db66c424-f903-5549-b85f-ca9c063bae97")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C20")
 					(unit 1)
@@ -9793,7 +9857,7 @@
 			(uuid "9ef6c5c9-d325-5f0b-a6f9-3943b73d0426")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C13")
 					(unit 1)
@@ -9884,7 +9948,7 @@
 			(uuid "96b3a8f9-5df9-49c8-b4dc-8adf8a595c76")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "R115")
 					(unit 1)
@@ -9975,7 +10039,7 @@
 			(uuid "cdc6bd35-1fc9-58be-8c82-c6cd5bfbc89f")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C14")
 					(unit 1)
@@ -10066,7 +10130,7 @@
 			(uuid "e7936131-383a-5def-a164-56b2393496b5")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C18")
 					(unit 1)
@@ -10157,9 +10221,100 @@
 			(uuid "fba83c9f-b814-5c59-a531-b081b06f6bf2")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FluxLowSide:C")
+		(at 240.03 283.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "566114a6-3d55-480b-890e-68defd8cdf7c")
+		(property "Reference" "C89"
+			(at 245.11 281.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 245.11 285.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 240.03 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 240.03 283.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Design status" "Existing assignment retained; footprint bundled from official KiCad9.0.0 library."
+			(at 240.03 283.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8948429a-8587-4f8e-8e4c-5dfff21342d9")
+		)
+		(pin "2"
+			(uuid "e8aeb383-a129-4bd2-934a-6423c87197a9")
+		)
+		(instances
+			(project "HEX4_Leg"
+				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
+					(reference "C89")
 					(unit 1)
 				)
 			)
@@ -10248,7 +10403,7 @@
 			(uuid "91033dbc-d8d8-5571-b484-14cdb990e0db")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C11")
 					(unit 1)
@@ -10339,7 +10494,7 @@
 			(uuid "2f9cf1ec-1ce6-5b1e-87e8-5220eeb33e53")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "R9")
 					(unit 1)
@@ -10428,7 +10583,7 @@
 			(uuid "ac711211-7cd3-5202-8221-487590ce2ea4")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "R5")
 					(unit 1)
@@ -10519,7 +10674,7 @@
 			(uuid "b0a1b76b-deff-5c65-b437-3b16d69cdd39")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C15")
 					(unit 1)
@@ -10596,7 +10751,7 @@
 			(uuid "4afb67db-2fce-4922-98cd-382053639924")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "R150")
 					(unit 1)
@@ -10687,7 +10842,7 @@
 			(uuid "4679cdd5-6fd1-57c3-928a-909a5b8c2dd2")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "R8")
 					(unit 1)
@@ -10778,7 +10933,7 @@
 			(uuid "d56bfdf2-a1fd-5e42-8b99-fb527c4a962e")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "R10")
 					(unit 1)
@@ -10869,7 +11024,7 @@
 			(uuid "ab2d7393-3cc3-52e1-b4c9-93f12c2a0057")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C7")
 					(unit 1)
@@ -10958,7 +11113,7 @@
 			(uuid "1fd2fcba-ceee-4e0a-acd0-b73b1955d873")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "U3")
 					(unit 1)
@@ -11049,7 +11204,7 @@
 			(uuid "74aa4aad-3462-5bf5-972d-50ad76c8325b")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C22")
 					(unit 1)
@@ -11140,7 +11295,7 @@
 			(uuid "82d45b80-6e39-53bb-9909-d0006a7fa42f")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "R2")
 					(unit 1)
@@ -11231,7 +11386,7 @@
 			(uuid "1f24d430-0676-5994-a6db-ed1897166ca2")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C10")
 					(unit 1)
@@ -11322,7 +11477,7 @@
 			(uuid "156a4eb6-e847-5733-bd23-f963e316c220")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C12")
 					(unit 1)
@@ -11413,7 +11568,7 @@
 			(uuid "eae7d96c-7f79-58d9-8b8a-e371cd1fdc8e")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C16")
 					(unit 1)
@@ -11504,7 +11659,7 @@
 			(uuid "6ad47a79-fcf0-5f5a-bb90-e3e3200571b4")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C8")
 					(unit 1)
@@ -11595,7 +11750,7 @@
 			(uuid "df436f21-b889-408f-984e-3d128421769f")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "R11")
 					(unit 1)
@@ -11684,7 +11839,7 @@
 			(uuid "83034435-7154-5a8a-9f47-0600b0db325d")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "R6")
 					(unit 1)
@@ -11775,7 +11930,7 @@
 			(uuid "10cddb63-82f3-5d9e-be7c-ded9f604fa4f")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "R13")
 					(unit 1)
@@ -11866,7 +12021,7 @@
 			(uuid "71ffaf45-6b49-54c1-9d24-abb250f4e24d")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C21")
 					(unit 1)
@@ -11957,7 +12112,7 @@
 			(uuid "1a7d57fd-cb73-5523-9574-f48e00c65251")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C9")
 					(unit 1)
@@ -12048,7 +12203,7 @@
 			(uuid "0fd1f4b0-1e37-5730-9b17-c2cbcbed13b1")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C23")
 					(unit 1)
@@ -12140,7 +12295,7 @@
 			(uuid "3b709dc8-cba5-4a25-a3b5-8866d8467840")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "J24")
 					(unit 1)
@@ -12231,7 +12386,7 @@
 			(uuid "1d06c972-9008-59ae-bcdd-c0c5373f9350")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "C19")
 					(unit 1)
@@ -12322,7 +12477,7 @@
 			(uuid "59afbcc4-0889-590d-bc4e-aae4eb9a1cfb")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "R3")
 					(unit 1)
@@ -12414,7 +12569,7 @@
 			(uuid "348f836d-7d92-59c3-832d-6d9cfc19cca2")
 		)
 		(instances
-			(project "Weevil"
+			(project "HEX4_Leg"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6/b182e0ae-fcfe-54d8-aea2-2b904af3346d"
 					(reference "J4")
 					(unit 1)

@@ -1,0 +1,17 @@
+{
+  "status": "UNROUTED_DRAFT",
+  "dimensions_mm": [
+    235,
+    100
+  ],
+  "copper_layers": 4,
+  "ground_plane": "In1.Cu zone defined; not filled or connected",
+  "physical_components": 246,
+  "mounting_holes": 4,
+  "hole_drill_mm": 3.2,
+  "hole_edge_offset_mm": 5,
+  "segments": 0,
+  "vias": 0,
+  "checks": "S-expression parse; pad net assignment; geometry bounding boxes inside board and nonoverlapping. No native KiCad DRC.",
+  "minimum_size_proven": false
+}
