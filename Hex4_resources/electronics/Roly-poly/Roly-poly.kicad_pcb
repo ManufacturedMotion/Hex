@@ -151,7 +151,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/e867608c-4f2b-4bb9-a1ac-db448d9b963e")
+		(sheetname "/")
+		(sheetfile "Roly-poly.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -995,7 +1004,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-OUT-Pad3)")
 			(pinfunction "OUT_3")
-			(pintype "output")
+			(pintype "output+no_connect")
 			(uuid "e44cfed5-ed8c-4162-800a-0a4ab0d7a9e2")
 		)
 		(pad "4" smd roundrect
@@ -1015,7 +1024,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PUSH-Pad5)")
 			(pinfunction "PUSH_5")
-			(pintype "output")
+			(pintype "output+no_connect")
 			(uuid "863b2bb0-0a04-403d-b671-eb543094663d")
 		)
 		(pad "6" smd roundrect
@@ -1530,6 +1539,19 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "31a40142-aedc-418d-80b0-5f848c19dd9a")
+	)
+	(gr_text "roly-poly"
+		(at 163.5 118.5 180)
+		(layer "B.SilkS")
+		(uuid "d5d4d1d3-68b2-4cb0-85ce-11d9f07ab403")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.125)
+				(bold yes)
+			)
+			(justify mirror)
+		)
 	)
 	(segment
 		(start 168.45 124.5625)
