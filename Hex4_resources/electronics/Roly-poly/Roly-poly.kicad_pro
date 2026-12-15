@@ -675,13 +675,18 @@
       {
         "filename": "Roly-poly.kicad_sch",
         "name": "Roly-poly",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "8e50e956-2fc4-4e25-85b2-9da0ba8da675"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R1",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "8e50e956-2fc4-4e25-85b2-9da0ba8da675",
+      "Roly-poly"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

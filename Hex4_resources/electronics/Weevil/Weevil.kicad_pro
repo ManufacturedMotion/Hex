@@ -178,7 +178,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -190,7 +189,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -202,7 +200,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -519,7 +516,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "HEX4_Leg.kicad_pro",
+    "filename": "Weevil.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -547,8 +544,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -557,7 +554,7 @@
       "idf": "",
       "netlist": "",
       "plot": "test",
-      "specctra_dsn": "../../HEX4_Leg.dsn",
+      "specctra_dsn": "../../Weevil.dsn",
       "step": "",
       "vrml": ""
     },
@@ -718,18 +715,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "HEX4_Leg.kicad_sch",
-        "name": "HEX4_Leg",
+        "filename": "Weevil.kicad_sch",
+        "name": "Weevil",
         "uuid": "5007d35f-26ba-53e0-bb33-cb701f4705e6"
       }
     ],
-    "used_designators": "#FLG1-6,C1-89,D1-6,F1-3,J1-25,JP1,L1-3,NT1,Q1-22,R1-126,R150,SW1,U1-10",
+    "used_designators": "R1-126,R150,#FLG1-6,J1-25,C1-89,D1-6,L1-3,F1-3,NT1,JP1,Q1-22,SW1,U1-10",
     "variants": []
   },
   "sheets": [
     [
       "5007d35f-26ba-53e0-bb33-cb701f4705e6",
-      "HEX4_Leg"
+      "Weevil"
     ],
     [
       "e6bedb0a-96a1-57bd-974f-56373fefebf0",

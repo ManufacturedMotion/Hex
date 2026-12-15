@@ -194,7 +194,7 @@
 			)
 		)
 		(instances
-			(project "HEX4_Leg"
+			(project "Weevil"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
 					(page "4")
 				)
@@ -239,7 +239,7 @@
 			)
 		)
 		(instances
-			(project "HEX4_Leg"
+			(project "Weevil"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
 					(page "8")
 				)
@@ -284,7 +284,7 @@
 			)
 		)
 		(instances
-			(project "HEX4_Leg"
+			(project "Weevil"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
 					(page "5")
 				)
@@ -329,7 +329,7 @@
 			)
 		)
 		(instances
-			(project "HEX4_Leg"
+			(project "Weevil"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
 					(page "9")
 				)
@@ -374,7 +374,7 @@
 			)
 		)
 		(instances
-			(project "HEX4_Leg"
+			(project "Weevil"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
 					(page "3")
 				)
@@ -419,7 +419,7 @@
 			)
 		)
 		(instances
-			(project "HEX4_Leg"
+			(project "Weevil"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
 					(page "6")
 				)
@@ -464,7 +464,7 @@
 			)
 		)
 		(instances
-			(project "HEX4_Leg"
+			(project "Weevil"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
 					(page "7")
 				)
@@ -509,7 +509,7 @@
 			)
 		)
 		(instances
-			(project "HEX4_Leg"
+			(project "Weevil"
 				(path "/5007d35f-26ba-53e0-bb33-cb701f4705e6"
 					(page "2")
 				)
