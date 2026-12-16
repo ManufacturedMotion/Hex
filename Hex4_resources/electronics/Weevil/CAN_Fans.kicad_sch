@@ -6271,7 +6271,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESDA5V3L"
+		(property "Value" "ESD2CANFD24DBZRQ1"
 			(at 322.58 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8452,7 +8452,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESDA5V3L"
+		(property "Value" "ESD2CANFD24DBZRQ1"
 			(at 322.58 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
