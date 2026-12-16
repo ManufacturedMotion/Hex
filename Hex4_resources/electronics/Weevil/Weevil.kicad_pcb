@@ -52123,7 +52123,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "ESDA5V3L"
+		(property "Value" "ESD2CANFD24DBZRQ1"
 			(at 0 -2.4 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -61087,7 +61087,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "ESDA5V3L"
+		(property "Value" "ESD2CANFD24DBZRQ1"
 			(at 0 -2.4 0)
 			(layer "B.Fab")
 			(hide yes)
