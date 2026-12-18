@@ -7718,7 +7718,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_DIP_x04"
+		(property "Value" "CONF"
 			(at 440.69 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -158,7 +158,7 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.15,
+        "min_through_hole_diameter": 0.3,
         "min_track_width": 0.15,
         "min_via_annular_width": 0.05,
         "min_via_diameter": 0.25,
@@ -756,7 +756,7 @@
         "uuid": "5007d35f-26ba-53e0-bb33-cb701f4705e6"
       }
     ],
-    "used_designators": "#FLG1-6,C1-91,D1-8,F1-3,J1-25,JP1,L1-3,NT1,Q1-22,R1-126,R150,SW1,U1-10,Y1",
+    "used_designators": "#FLG1-6,C1-102,D1-8,F1-3,J1-25,JP1,L1-3,NT1,Q1-22,R1-136,R150,SW1,TH1-3,U1-11,Y1",
     "variants": []
   },
   "sheets": [
