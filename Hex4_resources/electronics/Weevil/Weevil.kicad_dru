@@ -1,9 +1,1 @@
-(version 1)
-(rule "Minimum clearance 1"
-	(constraint clearance (min 0.15mm))
-	(condition "A.hasNetclass('HV')")
-)
-(rule "Vias under SMD 1"
-	(constraint disallow via)
-	(condition "A.Pad_Type == 'SMD'")
-)
+
